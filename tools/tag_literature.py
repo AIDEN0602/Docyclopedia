@@ -208,6 +208,8 @@ def tag(record):
         "has_abstract": bool(abstract), "open_access": bool(record.get("open_access")),
         "license": license_, "full_text_reusable": license_ in OPEN_LICENSES,
         "cited_by": record.get("cited_by") or 0,
+        "via": "Europe PMC", "record_url": f"https://europepmc.org/article/{record.get('source')}/{record['id']}",
+        "retrieved": "2026-12-14",
     }
 
 

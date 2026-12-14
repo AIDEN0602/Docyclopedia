@@ -33,7 +33,7 @@ Create `~/.puppy-brief/profile.md` listing the paths of your dog's record files.
 - `skills/puppy/scripts/search_pubmed.py`: dog-only PubMed search, with a small or large filter.
 - `skills/puppy/scripts/check_citations.py`: confirms each cited paper exists with that author and year.
 - `skills/puppy/eval.md`: pass or fail checks for an answer.
-- `data/`: a registry of 1,285 checked dog documents and datasets from 103 countries and regions, and an index of 188,969 dog papers. See `data/README.md`.
+- `data/`: a registry of 1,551 checked dog documents and datasets from 103 countries and regions, and an index of 223,984 dog papers. See `data/README.md`. Every source is listed in `data/SOURCES.md`.
 - `tools/`: the scripts that built and checked `data/`.
 
 ```sh

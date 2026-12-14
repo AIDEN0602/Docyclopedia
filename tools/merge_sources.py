@@ -5,6 +5,7 @@ Usage: merge_sources.py
 Every part must pass validate_sources.py first. A URL listed in two parts is kept once,
 from the part that comes first by name, and the drop is printed. Nothing else is removed.
 Adds `link_status` from data/sources/link_check.jsonl when that file exists.
+Also writes publishers.csv: every publisher in the registry with its row count and websites.
 """
 import collections
 import csv
@@ -62,6 +63,19 @@ def main():
         writer.writeheader()
         for row in rows:
             writer.writerow({k: "; ".join(v) if isinstance(v := row.get(k), list) else v for k in COLUMNS})
+    publishers = collections.defaultdict(lambda: {"rows": 0, "countries": set(), "sites": set(), "name": ""})
+    for row in rows:
+        entry = publishers[row["org_en"]]
+        entry["rows"] += 1
+        entry["name"] = row["org"]
+        entry["countries"].add(row["country"])
+        entry["sites"].add(row["url"].split("/")[2])
+    with (SOURCES / "publishers.csv").open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["publisher_en", "publisher", "countries", "rows", "sites"])
+        for name, entry in sorted(publishers.items(), key=lambda item: (-item[1]["rows"], item[0])):
+            writer.writerow([name, entry["name"], "; ".join(sorted(entry["countries"])), entry["rows"],
+                             "; ".join(sorted(entry["sites"]))])
     print(f"read {read_in} rows, wrote {len(rows)}, dropped {read_in - len(rows)} duplicates")
     print("review", dict(collections.Counter(r.get("review") or "not checked (no saved page)" for r in rows)))
     print("fetched_ok", dict(collections.Counter(r["fetched_ok"] for r in rows)))

@@ -63,3 +63,33 @@ One JSON object per line, UTF-8, no trailing commas.
 ```sh
 python3 tools/validate_sources.py data/sources/parts/<key>.jsonl
 ```
+
+## Columns added after a row is handed in
+
+The checking tools add these. Do not write them by hand.
+
+| Field | Added by | Meaning |
+|---|---|---|
+| `part` | `merge_sources.py` | the file in `parts/` the row came from |
+| `link_status` | `check_links.py` | HTTP status when the URL was opened, or 0 when it did not answer |
+| `review` | `apply_review.py` | `ok`, `fixed` or `unsupported`; empty when no page could be saved for a second reading |
+| `review_note` | `apply_review.py` | what the second reader found |
+| `contains_unverified` | `apply_review.py` | the first description of a row whose page could not be read; `contains` then says `not read` |
+
+`fetch_note` also names the copy that was read when the live page was blocked: an Internet Archive snapshot address or the publisher's data route.
+
+## Paper index rows
+
+`data/literature/index.jsonl.gz` (from Europe PMC) and `index_crossref.jsonl.gz` (from Crossref and JaLC, papers the first file does not have) share one format.
+
+| Field | Meaning |
+|---|---|
+| `id`, `source` | the record number and catalog at the service: `MED` and others for Europe PMC, `CROSSREF`, `JALC` |
+| `pmid`, `pmcid`, `doi` | identifiers, null when the service gave none |
+| `title`, `original_title` | English title, and the title in the paper's own language when the service has one |
+| `journal`, `year`, `language` | as given by the service; language falls back to the script of the title |
+| `scope` | `kept` (dogs people keep), `lab` (dog as a laboratory model), `unsorted` |
+| `study_type`, `topics`, `life_stage` | tags set by fixed word rules, never by a model |
+| `has_abstract`, `open_access`, `license`, `full_text_reusable`, `cited_by` | as given by the service |
+| `via`, `record_url`, `retrieved` | the service the row was pulled from, the page of the record, and the date |
+| `possible_duplicate_of` | set when a Crossref paper has the same title and year as a Europe PMC paper under another DOI |
