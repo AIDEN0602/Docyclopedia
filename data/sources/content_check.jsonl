@@ -1,0 +1,1325 @@
+{"id": "sg-avs-code-animal-welfare-pet-owners", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 9448, "verdict": "no_figures"}
+{"id": "sg-avs-code-animal-welfare-pet-industry", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 115012, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "sg-avs-code-animal-welfare-dog-trainers-annex", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 23240, "verdict": "no_figures"}
+{"id": "sg-avs-advisory-aversive-dog-training-devices", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2325, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "sg-avs-caring-for-a-dog", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 13675, "verdict": "no_figures"}
+{"id": "sg-avs-dog-training", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 13944, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "sg-avs-dog-cat-licensing-requirements", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 4740, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "sg-avs-dog-cat-licence-fees", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2782, "verdict": "no_figures"}
+{"id": "sg-avs-dog-limits-of-ownership", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 4475, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "sg-avs-specified-dogs", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 9379, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "sg-avs-importing-dogs-and-cats", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 25678, "verdict": "no_figures"}
+{"id": "sg-avs-death-of-a-pet", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 9001, "verdict": "no_figures"}
+{"id": "sg-avs-guidelines-animal-shelters", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2292, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "sg-avs-advisory-dogs-non-residential-premises", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2408, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "tw-moj-animal-protection-act", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 13443, "figures": 5, "missing": ["2021"], "verdict": "figures_partial"}
+{"id": "tw-moj-pet-registration-measures", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2235, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "tw-moj-specified-pet-business-measures", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 5343, "verdict": "no_figures"}
+{"id": "tw-moj-pet-food-reporting-measures", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2006, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "tw-moa-pet-registration-history-2026", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 7243, "figures": 7, "missing": ["2026", "1.46", "1.74"], "verdict": "figures_partial"}
+{"id": "tw-moa-pet-registration-amendment-2017", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 3472, "figures": 5, "missing": ["2017", "3000", "15000"], "verdict": "figures_partial"}
+{"id": "tw-moa-animal-info-dog-care-guide", "part": "cn-tw-hk-sea-in", "status": 0, "verdict": "no_saved_page"}
+{"id": "tw-moa-animal-info-portal", "part": "cn-tw-hk-sea-in", "status": 0, "verdict": "no_saved_page"}
+{"id": "tw-moa-pet-registration-portal", "part": "cn-tw-hk-sea-in", "status": 0, "verdict": "no_saved_page"}
+{"id": "tw-moa-pet-food-labelling-principles", "part": "cn-tw-hk-sea-in", "status": 0, "verdict": "no_saved_page"}
+{"id": "tw-vh-ntu-health-clinic-notes", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2849, "figures": 10, "missing": [], "verdict": "figures_found"}
+{"id": "hk-pets-gov-dog-licence-faq", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 18466, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "hk-afcd-faq-quarantine-dogs", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 7749, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "hk-pets-gov-before-getting-a-pet", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 7205, "verdict": "no_figures"}
+{"id": "hk-afcd-pet-food-safety-owners", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 14627, "verdict": "no_figures"}
+{"id": "hk-afcd-pet-food-safety-summary", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 5338, "verdict": "no_figures"}
+{"id": "hk-afcd-pet-food-safety-traders", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 30571, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "hk-afcd-import-dogs-cats", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 6762, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "hk-afcd-rabies-antibody-test-notes", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 23366, "verdict": "no_figures"}
+{"id": "hk-afcd-collection-of-animals-airport", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2193, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "hk-cap421a-rabies-regulation", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 62, "verdict": "thin_page"}
+{"id": "hk-cap421-rabies-ordinance", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 62, "verdict": "thin_page"}
+{"id": "hk-cap169-prevention-cruelty-animals", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 62, "verdict": "thin_page"}
+{"id": "hk-cap139b-animals-birds-trading-regulations", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 62, "verdict": "thin_page"}
+{"id": "hk-spca-vaccination", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 25837, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "hk-spca-deworming", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 19205, "verdict": "no_figures"}
+{"id": "hk-spca-heartworm-prevention", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 19841, "verdict": "no_figures"}
+{"id": "hk-spca-obesity-control", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 19611, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "cn-npcsc-animal-epidemic-prevention-law-2021", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 16706, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "cn-moa-pet-feed-announcement-20-2018", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 6105, "figures": 6, "missing": ["28"], "verdict": "figures_partial"}
+{"id": "cn-moa-national-animal-rabies-plan-2017-2020", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 4720, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "cn-customs-announcement-2019-05-pets-entry", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 5208, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "cn-sz-dog-management-rules-2020", "part": "cn-tw-hk-sea-in", "status": 0, "verdict": "no_saved_page"}
+{"id": "cn-bj-dog-registration-annual-check-measures-2003", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2976, "figures": 5, "missing": ["2026"], "verdict": "figures_partial"}
+{"id": "cn-moa-circular-animal-clinic-management-2025", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 4268, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "cn-cdc-rabies-technical-guideline-2016", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 73447, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "in-awbi-prevention-cruelty-animals-act-1960", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 53238, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "in-moefcc-abc-rules-2023", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 139921, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "in-moefcc-dog-breeding-marketing-rules-2017", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 110118, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "in-moefcc-pet-shop-rules-2018", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 102252, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "in-awbi-guidelines-pet-street-dogs-2015", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 6, "verdict": "thin_page"}
+{"id": "in-awbi-muzzle-dogs-guidelines-2022", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 4, "verdict": "thin_page"}
+{"id": "in-awbi-advisory-heat-2026", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 13840, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "in-awbi-abc-handbook-2025", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 219662, "verdict": "no_figures"}
+{"id": "in-ncdc-napre-2021", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 271462, "figures": 2, "missing": ["132"], "verdict": "figures_partial"}
+{"id": "in-nrcp-about-napre-page", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 8489, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "in-bis-is-11968-2019-pet-food", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2359, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "sg-avs-sva-vaccination-guidelines-dogs-cats", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 87001, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-troccap-canine-endoparasites-guidelines", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 138735, "figures": 2, "missing": ["76"], "verdict": "figures_partial"}
+{"id": "int-troccap-ectoparasites-guidelines-dogs-cats", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 81024, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-vgg-asian-recommendations-2014", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 91060, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "int-asean-rabies-elimination-strategy", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 83254, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "my-dvs-animal-welfare-act-2015", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 74551, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "my-dvs-code-of-practice-pet-boarding-kakh-01", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 50691, "verdict": "no_figures"}
+{"id": "my-dvs-code-of-practice-animal-training-kakh-08", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 54162, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "my-dvs-code-of-practice-pet-breeding-kakh-04", "part": "cn-tw-hk-sea-in", "status": 200, "verdict": "no_saved_page"}
+{"id": "ph-lawphil-ra-9482-anti-rabies-act-2007", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 16522, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ph-lawphil-ra-8485-animal-welfare-act-1998", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 9137, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ph-lawphil-ra-10631-animal-welfare-act-amendment-2013", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 7389, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "vn-moard-circular-07-2016-consolidated-2025", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 210063, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "id-kementan-masterplan-rabies-2019", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 344050, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "th-dld-niah-important-zoonoses-in-thailand-2022", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 291197, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "th-dld-niah-rabies-in-animals-page", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 14455, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "th-ddc-rabies-disease-page", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 22408, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "tw-moj-animal-infectious-disease-control-act", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 13532, "figures": 5, "missing": ["30000", "150000", "2019"], "verdict": "figures_partial"}
+{"id": "mo-al-law-4-2016-animal-protection", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 84731, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "lk-moh-national-strategic-plan-rabies-2022-2026", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 303027, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "sg-sva-position-brachycephalic-breeds", "part": "cn-tw-hk-sea-in", "status": 0, "verdict": "no_saved_page"}
+{"id": "sg-sva-statement-force-free-training", "part": "cn-tw-hk-sea-in", "status": 0, "verdict": "no_saved_page"}
+{"id": "sg-sva-position-veterinary-dentistry", "part": "cn-tw-hk-sea-in", "status": 0, "verdict": "no_saved_page"}
+{"id": "hk-spca-pet-loss-support-portal", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 4057, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "in-aqcs-import-pet-dogs-sop", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 18686, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "th-oaa-washington-import-dogs-cats-rabbits-2025", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 6957, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "th-dld-requirements-importation-dogs-cats", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2586, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-vaccination-guidelines-2024-zh", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 129443, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-vaccination-guidelines-2015-zh-hant", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 114868, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "id-uu-41-2014-peternakan-kesehatan-hewan", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 72131, "figures": 7, "missing": ["2023"], "verdict": "figures_partial"}
+{"id": "ph-da-bai-national-rabies-strategic-plan-2020-2025", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 264486, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "my-dvs-pet-passport-vaccinations-for-dogs", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 5222, "verdict": "no_figures"}
+{"id": "my-dvs-pet-passport-import-rules", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 6734, "verdict": "no_figures"}
+{"id": "my-dvs-pet-passport-faq", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 3618, "verdict": "no_figures"}
+{"id": "tw-aphia-import-dogs-cats-faq-2024", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 19570, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "sg-hdb-guidelines-keeping-pets", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 1519, "verdict": "no_figures"}
+{"id": "sg-sso-animals-birds-licensing-control-cats-dogs-rules-2024", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 8288, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "hk-pets-gov-dogs-proper-care", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 18731, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "hk-pets-gov-dogs-neutering", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2935, "verdict": "no_figures"}
+{"id": "hk-pets-gov-no-abandonment", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 6885, "verdict": "no_figures"}
+{"id": "hk-afcd-code-of-practice-dog-breeders-cat-a-2017", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 47226, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "hk-afcd-licence-conditions-dog-breeder-cat-b-2025", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 26386, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "cn-moa-national-zoonoses-plan-2022-2030", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 14506, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "cn-ndcpa-rabies-exposure-management-2023", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 4299, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "cn-moa-animal-clinic-management-measures-2022", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 4861, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "cn-bj-dog-management-regulation-2026", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 8558, "figures": 11, "missing": ["04", "01", "15", "30", "1000", "500"], "verdict": "figures_partial"}
+{"id": "cn-sh-dog-management-regulation-2016", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 7953, "verdict": "no_figures"}
+{"id": "tw-taipei-animal-protection-by-law-2015", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 4724, "figures": 3, "missing": ["2015"], "verdict": "figures_partial"}
+{"id": "tw-taipei-tcapo-rabies-vaccination-notice", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2921, "figures": 3, "missing": ["30000", "150000", "2023"], "verdict": "figures_missing"}
+{"id": "tw-taipei-tcapo-pet-registration-service", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 2543, "figures": 3, "missing": ["2026"], "verdict": "figures_partial"}
+{"id": "sg-avs-guidelines-dog-training-behaviour-rehabilitation-2022", "part": "cn-tw-hk-sea-in", "status": 200, "text_chars": 23822, "verdict": "no_figures"}
+{"id": "th-royal-gazette-animal-cruelty-welfare-act-2014", "part": "cn-tw-hk-sea-in", "status": 400, "verdict": "no_saved_page"}
+{"id": "gb-glasgow-cmps-sf-canine", "part": "cross-topic", "status": 200, "text_chars": 5615, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-csu-canine-acute-pain-scale", "part": "cross-topic", "status": 200, "text_chars": 5605, "verdict": "no_figures"}
+{"id": "fi-helsinki-hcpi-e2-owner-questionnaire", "part": "cross-topic", "status": 200, "text_chars": 6309, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-liverpool-load-questionnaire", "part": "cross-topic", "status": 200, "text_chars": 5010, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-coast-canine-osteoarthritis-staging-tool", "part": "cross-topic", "status": 200, "text_chars": 4680, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-lincoln-sound-sensitivity-scale-lsss", "part": "cross-topic", "status": 200, "text_chars": 6233, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "us-osu-how-will-i-know-quality-of-life", "part": "cross-topic", "status": 200, "text_chars": 34989, "verdict": "no_figures"}
+{"id": "us-osu-behavior-quality-of-life-scale-2024", "part": "cross-topic", "status": 200, "text_chars": 8518, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-dovelewis-canine-hhhhhmm-qol-scale", "part": "cross-topic", "status": 200, "text_chars": 4411, "verdict": "no_figures"}
+{"id": "us-villalobos-quality-of-life-to-the-end-of-life-2011", "part": "cross-topic", "status": 200, "text_chars": 17735, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-penn-cbarq-canine-behavioral-assessment-questionnaire", "part": "cross-topic", "status": 200, "text_chars": 1154, "verdict": "no_figures"}
+{"id": "gb-cambridge-boas-research-group", "part": "cross-topic", "status": 200, "text_chars": 5653, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-penn-canine-brief-pain-inventory-form", "part": "cross-topic", "status": 403, "verdict": "no_saved_page"}
+{"id": "int-fediaf-nutritional-guidelines-2025", "part": "cross-topic", "status": 200, "text_chars": 427059, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "int-fediaf-sab-statement-nutrition-senior-dogs", "part": "cross-topic", "status": 200, "text_chars": 20775, "verdict": "no_figures"}
+{"id": "int-fediaf-nutritional-guidelines-page", "part": "cross-topic", "status": 200, "text_chars": 5332, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-pet-nutrition-alliance", "part": "cross-topic", "status": 200, "text_chars": 746, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-nap-nrc-nutrient-requirements-dogs-cats-2006", "part": "cross-topic", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-wsu-mdr1-in-dogs-problem-medications", "part": "cross-topic", "status": 200, "text_chars": 10764, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-fda-animal-drugs-at-fda", "part": "cross-topic", "status": 200, "text_chars": 1366, "verdict": "no_figures"}
+{"id": "gb-vmd-product-information-database", "part": "cross-topic", "status": 200, "text_chars": 5141, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-noah-compendium-datasheets", "part": "cross-topic", "status": 200, "text_chars": 5395, "verdict": "no_figures"}
+{"id": "eu-eu-union-product-database-veterinary", "part": "cross-topic", "status": 200, "text_chars": 323, "verdict": "thin_page"}
+{"id": "us-aspca-toxic-non-toxic-plants-list", "part": "cross-topic", "status": 200, "text_chars": 4311, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-cornell-clinical-pathology-reference-intervals", "part": "cross-topic", "status": 200, "text_chars": 4867, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-cornell-eclinpath", "part": "cross-topic", "status": 200, "text_chars": 9441, "verdict": "no_figures"}
+{"id": "us-msd-veterinary-manual-dog-owners", "part": "cross-topic", "status": 200, "text_chars": 28094, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-vin-veterinary-partner", "part": "cross-topic", "status": 200, "text_chars": 9574, "verdict": "no_figures"}
+{"id": "us-recover-initiative-cpr-guidelines", "part": "cross-topic", "status": 520, "verdict": "no_saved_page"}
+{"id": "int-iaabc-position-statement-lima", "part": "cross-topic", "status": 200, "text_chars": 21220, "verdict": "no_figures"}
+{"id": "us-iaabc-joint-standards-of-practice", "part": "cross-topic", "status": 200, "text_chars": 4112, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-ccpdt-joint-standards-of-practice-code-of-ethics-2023", "part": "cross-topic", "status": 200, "text_chars": 10052, "figures": 1, "missing": ["2023"], "verdict": "figures_missing"}
+{"id": "us-ccpdt-standards-of-practice-code-of-ethics-2025", "part": "cross-topic", "status": 200, "text_chars": 35857, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-kpa-ctp-code-of-conduct-2024", "part": "cross-topic", "status": 200, "text_chars": 9911, "verdict": "no_figures"}
+{"id": "gb-abtc-code-of-professional-conduct-2025", "part": "cross-topic", "status": 200, "text_chars": 10068, "verdict": "no_figures"}
+{"id": "us-avsab-position-statements", "part": "cross-topic", "status": 200, "text_chars": 6484, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-igdf-standards-2026-summary", "part": "cross-topic", "status": 200, "text_chars": 6182, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-adi-global-assistance-dog-policy-statement", "part": "cross-topic", "status": 200, "text_chars": 5053, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-fci-agility-regulations", "part": "cross-topic", "status": 200, "text_chars": 36652, "figures": 10, "missing": [], "verdict": "figures_found"}
+{"id": "us-duke-canine-cognition-center", "part": "cross-topic", "status": 200, "text_chars": 7881, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-portsmouth-dog-cognition-centre", "part": "cross-topic", "status": 403, "verdict": "no_saved_page"}
+{"id": "int-manydogs-project", "part": "cross-topic", "status": 200, "text_chars": 1962, "verdict": "no_figures"}
+{"id": "us-harvard-canine-brains-project", "part": "cross-topic", "status": 200, "text_chars": 3328, "verdict": "no_figures"}
+{"id": "hu-elte-family-dog-project", "part": "cross-topic", "status": 200, "text_chars": 24437, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-avma-guidelines-euthanasia-animals-2020", "part": "cross-topic", "status": 302, "verdict": "no_saved_page"}
+{"id": "us-cornell-pet-loss-resources-support", "part": "cross-topic", "status": 200, "text_chars": 23416, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-tufts-pet-loss-support-helpline", "part": "cross-topic", "status": 200, "text_chars": 10729, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-coursera-duke-dog-emotion-and-cognition", "part": "cross-topic", "status": 200, "text_chars": 17764, "figures": 4, "missing": ["223000"], "verdict": "figures_partial"}
+{"id": "gb-coursera-edinburgh-truth-about-cats-and-dogs", "part": "cross-topic", "status": 200, "text_chars": 15321, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "us-vohc-accepted-products", "part": "cross-topic", "status": 200, "text_chars": 15454, "verdict": "no_figures"}
+{"id": "us-cornell-blue-green-algae-poisoning", "part": "cross-topic", "status": 200, "text_chars": 6912, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-epa-protect-your-pets-wildfire-smoke", "part": "cross-topic", "status": 200, "text_chars": 6921, "verdict": "no_figures"}
+{"id": "us-ready-gov-prepare-your-pets-for-disasters", "part": "cross-topic", "status": 200, "text_chars": 7754, "verdict": "no_figures"}
+{"id": "us-center-for-pet-safety-2013-harness-study", "part": "cross-topic", "status": 0, "verdict": "no_saved_page"}
+{"id": "int-wsava-iso-11784-11785-historical-overview", "part": "cross-topic", "status": 200, "text_chars": 7314, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-ofa-hip-international-ratings-matrix", "part": "cross-topic", "status": 200, "text_chars": 2039, "figures": 11, "missing": [], "verdict": "figures_found"}
+{"id": "us-ofa-patellar-luxation", "part": "cross-topic", "status": 200, "text_chars": 10285, "verdict": "no_figures"}
+{"id": "us-antech-pennhip-hip-screening", "part": "cross-topic", "status": 200, "text_chars": 3987, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-cornell-patellar-luxation-client-page", "part": "cross-topic", "status": 200, "text_chars": 6548, "verdict": "no_figures"}
+{"id": "us-avdc-stages-of-pet-periodontal-disease", "part": "cross-topic", "status": 200, "text_chars": 3200, "verdict": "no_figures"}
+{"id": "us-missouri-at-home-monitoring-heart-disease", "part": "cross-topic", "status": 200, "text_chars": 5101, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-tufts-monitoring-heart-disease-treatment-at-home", "part": "cross-topic", "status": 200, "text_chars": 5240, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "us-tamu-home-sleeping-resting-breathing-rate", "part": "cross-topic", "status": 403, "verdict": "no_saved_page"}
+{"id": "gb-waltham-puppy-growth-charts", "part": "cross-topic", "status": 200, "text_chars": 18945, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-royalcanin-fecal-scoring-system-dogs", "part": "cross-topic", "status": 200, "text_chars": 6748, "verdict": "no_figures"}
+{"id": "us-umn-veterinary-preventive-medicine-open-textbook", "part": "cross-topic", "status": 200, "text_chars": 2446, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-uguelph-small-animal-clinical-skills-textbook", "part": "cross-topic", "status": 200, "text_chars": 5338, "verdict": "no_figures"}
+{"id": "us-umn-small-large-animal-dermatology-handbook", "part": "cross-topic", "status": 200, "text_chars": 11116, "verdict": "no_figures"}
+{"id": "us-osu-top-10-foods-to-avoid-for-dogs", "part": "cross-topic", "status": 200, "text_chars": 3444, "verdict": "no_figures"}
+{"id": "us-cornell-xylitol-toxicities", "part": "cross-topic", "status": 200, "text_chars": 5717, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-msd-vet-manual-food-hazards-pet-owner", "part": "cross-topic", "status": 200, "text_chars": 9943, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-iata-container-requirement-1-dogs-cats", "part": "cross-topic", "status": 200, "text_chars": 19997, "verdict": "no_figures"}
+{"id": "int-iata-guidance-passengers-traveling-with-dog-or-cat-in-cabin", "part": "cross-topic", "status": 200, "text_chars": 6186, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-iata-travelers-pet-corner", "part": "cross-topic", "status": 200, "text_chars": 17194, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-red-cross-pet-first-aid-resources", "part": "cross-topic", "status": 200, "text_chars": 985, "verdict": "no_figures"}
+{"id": "us-aspca-canine-fear-scale", "part": "cross-topic", "status": 200, "text_chars": 6018, "verdict": "no_figures"}
+{"id": "us-cornell-recognizing-pain-in-dogs", "part": "cross-topic", "status": 200, "text_chars": 7228, "verdict": "no_figures"}
+{"id": "us-cornell-obesity-and-weight-loss-in-dogs", "part": "cross-topic", "status": 200, "text_chars": 7436, "verdict": "no_figures"}
+{"id": "us-cornell-basket-muzzle-training", "part": "cross-topic", "status": 200, "text_chars": 7877, "verdict": "no_figures"}
+{"id": "us-cornell-dog-safety-poor-air-quality-wildfire-smoke", "part": "cross-topic", "status": 200, "text_chars": 4563, "verdict": "no_figures"}
+{"id": "us-cornell-canine-health-topics-index", "part": "cross-topic", "status": 200, "text_chars": 3840, "verdict": "no_figures"}
+{"id": "us-avsab-humane-dog-training-position-statement-2021", "part": "cross-topic", "status": 200, "text_chars": 25562, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-avsab-puppy-socialization-position-statement", "part": "cross-topic", "status": 200, "text_chars": 11685, "verdict": "no_figures"}
+{"id": "us-avsab-positive-veterinary-care-position-statement", "part": "cross-topic", "status": 200, "text_chars": 19435, "verdict": "no_figures"}
+{"id": "us-avsab-dominance-theory-position-statement", "part": "cross-topic", "status": 200, "text_chars": 29560, "verdict": "no_figures"}
+{"id": "us-avsab-breed-specific-legislation-position-statement", "part": "cross-topic", "status": 200, "text_chars": 50817, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-avsab-how-to-choose-a-trainer", "part": "cross-topic", "status": 200, "text_chars": 3653, "verdict": "no_figures"}
+{"id": "us-aspcapro-normal-tpr-dogs-cats-poster", "part": "cross-topic", "status": 200, "text_chars": 407, "figures": 13, "missing": [], "verdict": "figures_found"}
+{"id": "us-ucdavis-cvet-normal-vital-signs-2024", "part": "cross-topic", "status": 200, "text_chars": 9866, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "ca-uguelph-vital-parameters-hydration-assessment", "part": "cross-topic", "status": 200, "text_chars": 5830, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-cornell-normal-whelping-process", "part": "cross-topic", "status": 200, "text_chars": 8471, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-msd-vet-manual-whelping-and-queening", "part": "cross-topic", "status": 200, "text_chars": 4351, "figures": 14, "missing": [], "verdict": "figures_found"}
+{"id": "us-cornell-winter-safety-tips-dogs", "part": "cross-topic", "status": 200, "text_chars": 8881, "verdict": "no_figures"}
+{"id": "us-csu-cold-safety-tips-pets", "part": "cross-topic", "status": 200, "text_chars": 12571, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-uconn-cold-weather-safety-dogs-cats", "part": "cross-topic", "status": 200, "text_chars": 12392, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ie-dogs-trust-five-freedoms-of-animal-welfare-course", "part": "cross-topic", "status": 200, "text_chars": 4491, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-javma-ccds-working-group-guidelines-2026", "part": "cross-topic", "status": 200, "text_chars": 8016, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-tufts-nutrition-online-tools-resources", "part": "cross-topic", "status": 200, "text_chars": 7222, "verdict": "no_figures"}
+{"id": "us-tufts-nutrition-faqs", "part": "cross-topic", "status": 200, "text_chars": 14939, "verdict": "no_figures"}
+{"id": "int-adi-summary-of-standards", "part": "cross-topic", "status": 200, "text_chars": 4657, "verdict": "no_figures"}
+{"id": "us-recover-pet-owner-cpr-course", "part": "cross-topic", "status": 520, "verdict": "no_saved_page"}
+{"id": "int-recover-2024-guidelines-translations", "part": "cross-topic", "status": 520, "verdict": "no_saved_page"}
+{"id": "us-aspca-people-foods-to-avoid-feeding-your-pets", "part": "cross-topic", "status": 200, "text_chars": 7128, "verdict": "no_figures"}
+{"id": "us-pet-poison-helpline-home", "part": "cross-topic", "status": 200, "text_chars": 6512, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-wikivet-veterinary-education-resource", "part": "cross-topic", "status": 202, "verdict": "no_saved_page"}
+{"id": "int-ivis-international-veterinary-information-service", "part": "cross-topic", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-oehha-dog-owners-fact-sheet-harmful-algal-blooms", "part": "cross-topic", "status": 200, "text_chars": 5215, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-utah-deq-keeping-dogs-safe-from-harmful-algae", "part": "cross-topic", "status": 200, "text_chars": 12140, "verdict": "no_figures"}
+{"id": "us-wa-doh-toxic-blue-green-algae-vet-reference", "part": "cross-topic", "status": 200, "text_chars": 8501, "verdict": "no_figures"}
+{"id": "us-epa-protect-your-pets-from-wildfire-smoke-factsheet", "part": "cross-topic", "status": 200, "text_chars": 5167, "verdict": "no_figures"}
+{"id": "us-cornell-canine-hip-dysplasia", "part": "cross-topic", "status": 200, "text_chars": 8539, "verdict": "no_figures"}
+{"id": "us-cornell-osteoarthritis-dogs", "part": "cross-topic", "status": 200, "text_chars": 6906, "verdict": "no_figures"}
+{"id": "us-cornell-anxious-behavior-dogs", "part": "cross-topic", "status": 200, "text_chars": 9663, "verdict": "no_figures"}
+{"id": "us-cornell-raw-foods-for-dogs-evidence", "part": "cross-topic", "status": 200, "text_chars": 8298, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-cornell-genetic-disease-resources", "part": "cross-topic", "status": 200, "text_chars": 10767, "verdict": "no_figures"}
+{"id": "us-msd-vet-manual-nutritional-requirements-small-animals", "part": "cross-topic", "status": 200, "text_chars": 51643, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-msd-vet-manual-euthanasia-and-pet-loss", "part": "cross-topic", "status": 200, "text_chars": 4554, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-guide-dogs-excellence-in-dog-welfare-guide", "part": "cross-topic", "status": 200, "text_chars": 79058, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "gb-royal-kennel-club-accredited-instructors-code-of-practice", "part": "cross-topic", "status": 200, "text_chars": 14175, "verdict": "no_figures"}
+{"id": "us-fda-pet-food-regulation-page", "part": "cross-topic", "status": 200, "text_chars": 7611, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-dogagingproject-open-data", "part": "datasets", "status": 200, "text_chars": 3721, "verdict": "no_figures"}
+{"id": "us-dogagingproject-curated-summary-tables", "part": "datasets", "status": 200, "text_chars": 3448, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-dogagingproject-datarelease-codebooks", "part": "datasets", "status": 200, "text_chars": 3845, "verdict": "no_figures"}
+{"id": "us-darwinsark-darwins-dogs", "part": "datasets", "status": 200, "text_chars": 28, "verdict": "thin_page"}
+{"id": "us-morris-golden-retriever-lifetime-study", "part": "datasets", "status": 403, "verdict": "no_saved_page"}
+{"id": "gb-savsnet-using-data-for-research", "part": "datasets", "status": 200, "text_chars": 8747, "verdict": "no_figures"}
+{"id": "gb-savsnet-dog-breeds-uk", "part": "datasets", "status": 200, "text_chars": 6674, "verdict": "no_figures"}
+{"id": "gb-savsnet-real-time-disease-surveillance", "part": "datasets", "status": 200, "text_chars": 9824, "verdict": "no_figures"}
+{"id": "gb-savsnet-prescriptions-2024", "part": "datasets", "status": 200, "text_chars": 6565, "verdict": "no_figures"}
+{"id": "us-nyc-dog-licensing", "part": "datasets", "status": 200, "text_chars": 467, "verdict": "no_figures"}
+{"id": "us-nyc-dohmh-dog-bite-data", "part": "datasets", "status": 200, "text_chars": 469, "verdict": "no_figures"}
+{"id": "us-austin-animal-center-outcomes", "part": "datasets", "status": 200, "text_chars": 762, "verdict": "no_figures"}
+{"id": "us-austin-animal-center-intakes", "part": "datasets", "status": 200, "text_chars": 761, "verdict": "no_figures"}
+{"id": "us-seattle-pet-licenses", "part": "datasets", "status": 200, "text_chars": 213, "verdict": "thin_page"}
+{"id": "us-cambridge-ma-dogs-of-cambridge", "part": "datasets", "status": 200, "text_chars": 233, "verdict": "thin_page"}
+{"id": "us-howard-county-md-animal-licenses", "part": "datasets", "status": 200, "text_chars": 230, "verdict": "thin_page"}
+{"id": "ca-calgary-licensed-pets", "part": "datasets", "status": 200, "text_chars": 188, "verdict": "thin_page"}
+{"id": "ca-calgary-top-100-licensed-dog-breeds", "part": "datasets", "status": 200, "text_chars": 202, "verdict": "thin_page"}
+{"id": "ca-calgary-pets-impound-outcomes", "part": "datasets", "status": 200, "text_chars": 196, "verdict": "thin_page"}
+{"id": "ca-edmonton-pet-licenses-by-neighbourhood", "part": "datasets", "status": 200, "text_chars": 481, "verdict": "no_figures"}
+{"id": "us-sonoma-county-animal-shelter-intake-outcome", "part": "datasets", "status": 200, "text_chars": 199, "verdict": "thin_page"}
+{"id": "us-dallas-animal-shelter-fy2023-2026", "part": "datasets", "status": 200, "text_chars": 338, "verdict": "thin_page"}
+{"id": "us-dallas-dog-bite-data", "part": "datasets", "status": 200, "text_chars": 301, "verdict": "thin_page"}
+{"id": "us-lacity-animal-services-intake-2011-2013", "part": "datasets", "status": 200, "text_chars": 224, "verdict": "thin_page"}
+{"id": "us-norfolk-nacc-shelter-data", "part": "datasets", "status": 200, "text_chars": 573, "verdict": "no_figures"}
+{"id": "us-batonrouge-animal-control-incidents", "part": "datasets", "status": 200, "text_chars": 321, "verdict": "thin_page"}
+{"id": "us-nys-doh-rabies-laboratory-submissions", "part": "datasets", "status": 200, "text_chars": 506, "verdict": "no_figures"}
+{"id": "int-zenodo-dog-health-vitals", "part": "datasets", "status": 200, "text_chars": 2538, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-zenodo-vetxray-thoracic-radiographs", "part": "datasets", "status": 200, "text_chars": 5080, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-zenodo-canine-cutaneous-scc-histopathology", "part": "datasets", "status": 200, "text_chars": 21275, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "ch-zenodo-canine-cancer-incidence-model", "part": "datasets", "status": 200, "text_chars": 4098, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ch-zenodo-swiss-canine-cancer-registry-2008-2020", "part": "datasets", "status": 200, "text_chars": 2209, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "ch-zenodo-dog-pain-database", "part": "datasets", "status": 200, "text_chars": 5341, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-zenodo-dog-play-pant-vocalizations", "part": "datasets", "status": 200, "text_chars": 8117, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "int-zenodo-barkmeowdb", "part": "datasets", "status": 200, "text_chars": 2131, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "it-zenodo-limb-development-large-dogs", "part": "datasets", "status": 200, "text_chars": 3638, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-dryad-ancestry-inclusive-dog-genomics-2022", "part": "datasets", "status": 200, "text_chars": 5813, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-dryad-complex-disease-mapping-dog-2016", "part": "datasets", "status": 200, "text_chars": 4430, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-dryad-genetic-characterization-dog-personality", "part": "datasets", "status": 200, "text_chars": 4436, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-dryad-shelter-dog-in-kennel-behavior", "part": "datasets", "status": 200, "text_chars": 4474, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "se-dryad-reproduction-lifespan-dogs", "part": "datasets", "status": 200, "text_chars": 5381, "verdict": "no_figures"}
+{"id": "gb-dryad-standardised-activity-domestic-dogs", "part": "datasets", "status": 200, "text_chars": 14710, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "it-zenodo-unipi-animal-cancer-registry-age-at-diagnosis", "part": "datasets", "status": 200, "text_chars": 2521, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "int-zenodo-canvas-canine-variant-atlas", "part": "datasets", "status": 200, "text_chars": 4223, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-zenodo-dogfacenet-datasets", "part": "datasets", "status": 200, "text_chars": 3736, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-zenodo-efsa-amr-dogs-cats-data-extraction", "part": "datasets", "status": 200, "text_chars": 2913, "verdict": "no_figures"}
+{"id": "int-zenodo-eeg-dog-sleep-trazodone", "part": "datasets", "status": 200, "text_chars": 7628, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-zenodo-petfinder-dogs-images", "part": "datasets", "status": 200, "text_chars": 2698, "verdict": "no_figures"}
+{"id": "int-zenodo-ehraf-cross-cultural-dog-database", "part": "datasets", "status": 200, "text_chars": 2884, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "gb-rvc-vetcompass-open-access-data", "part": "datasets", "status": 200, "text_chars": 17462, "verdict": "no_figures"}
+{"id": "gb-rvc-vetcompass-disease-prevalence-dogs", "part": "datasets", "status": 200, "text_chars": 2349, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "gb-rvc-vetcompass-clinical-benchmarking", "part": "datasets", "status": 200, "text_chars": 6759, "verdict": "no_figures"}
+{"id": "gb-rvc-vetcompass-health-infographics", "part": "datasets", "status": 200, "text_chars": 2334, "verdict": "no_figures"}
+{"id": "au-omia-online-mendelian-inheritance-in-animals", "part": "datasets", "status": 200, "text_chars": 2679, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "gb-kennel-club-breed-registration-statistics", "part": "datasets", "status": 200, "text_chars": 11351, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-akc-most-popular-breeds", "part": "datasets", "status": 200, "text_chars": 3884, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-fci-breeds-nomenclature", "part": "datasets", "status": 200, "text_chars": 5119, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-fda-openfda-animal-veterinary-adverse-events", "part": "datasets", "status": 200, "text_chars": 1899, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-fda-green-book", "part": "datasets", "status": 200, "text_chars": 6715, "verdict": "no_figures"}
+{"id": "us-fda-canine-dcm-investigation", "part": "datasets", "status": 200, "text_chars": 22244, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-fda-animal-veterinary-recalls-withdrawals", "part": "datasets", "status": 200, "text_chars": 4429, "verdict": "no_figures"}
+{"id": "us-aspca-toxic-and-non-toxic-plants", "part": "datasets", "status": 200, "text_chars": 4311, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "be-fediaf-nutritional-guidelines-2025", "part": "datasets", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-usda-fooddata-central-downloads", "part": "datasets", "status": 200, "text_chars": 18330, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "int-who-gho-rabies", "part": "datasets", "status": 200, "text_chars": 7956, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-health-canada-drug-product-database", "part": "datasets", "status": 200, "text_chars": 6635, "verdict": "no_figures"}
+{"id": "gb-vmd-product-information-database", "part": "datasets", "status": 200, "text_chars": 5141, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-petdiseasealerts-forecast-maps", "part": "datasets", "status": 200, "text_chars": 1934, "verdict": "no_figures"}
+{"id": "us-stanford-dogs-dataset", "part": "datasets", "status": 200, "text_chars": 60, "verdict": "thin_page"}
+{"id": "cn-tsinghua-dogs", "part": "datasets", "status": 200, "text_chars": 2747, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "gb-oxford-iiit-pet-dataset", "part": "datasets", "status": 200, "text_chars": 2444, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-stanfordextra-dog-keypoints", "part": "datasets", "status": 200, "text_chars": 7614, "figures": 1, "missing": ["12000"], "verdict": "figures_missing"}
+{"id": "de-barc-3d-dog-shape", "part": "datasets", "status": 200, "text_chars": 2848, "verdict": "no_figures"}
+{"id": "us-ddanielle-dogspeak-dataset", "part": "datasets", "status": 200, "text_chars": 8815, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "us-catvd-canine-age-transition-vocalization", "part": "datasets", "status": 200, "text_chars": 35747, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "us-barkopedia-dog-vocal-detection", "part": "datasets", "status": 200, "text_chars": 4126, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "us-google-audioset-dog", "part": "datasets", "status": 200, "text_chars": 1299, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "us-upenn-cbarq-canine-behavioral-assessment", "part": "datasets", "status": 200, "text_chars": 14241, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "us-banfield-state-of-pet-health", "part": "datasets", "status": 200, "text_chars": 14464, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-dryad-canine-mendelian-variants-million-dogs", "part": "datasets", "status": 200, "text_chars": 4003, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "us-dryad-erbb4-lifespan-golden-retrievers", "part": "datasets", "status": 200, "text_chars": 4495, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "us-harvard-dataverse-dap-blood-biomarkers-aging", "part": "datasets", "status": 202, "verdict": "no_saved_page"}
+{"id": "us-harvard-dataverse-shelter-dog-breed-dna", "part": "datasets", "status": 202, "verdict": "no_saved_page"}
+{"id": "kr-mafra-national-animal-protection-rescued-animals-api", "part": "datasets", "status": 200, "text_chars": 4036, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "jp-moe-dog-cat-intake-disposal-statistics", "part": "datasets", "status": 200, "text_chars": 3212, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "ch-zurich-hundebestaende-seit-2014", "part": "datasets", "status": 200, "text_chars": 6878, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "ch-zurich-aktueller-hundebestand", "part": "datasets", "status": 200, "text_chars": 6080, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-aspca-shelter-statistics", "part": "datasets", "status": 200, "text_chars": 9986, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "us-socrata-discovery-api", "part": "datasets", "status": 200, "text_chars": 565738, "verdict": "no_figures"}
+{"id": "int-figshare-search-api", "part": "datasets", "status": 404, "verdict": "no_saved_page"}
+{"id": "int-huggingface-datasets-api", "part": "datasets", "status": 200, "text_chars": 2051, "figures": 3, "missing": ["2000"], "verdict": "figures_partial"}
+{"id": "int-wikidata-dog-breeds-sparql", "part": "datasets", "status": 200, "text_chars": 129, "verdict": "thin_page"}
+{"id": "int-ajol-african-journals-online", "part": "datasets", "status": 405, "verdict": "no_saved_page"}
+{"id": "ru-cyberleninka", "part": "datasets", "status": 403, "verdict": "no_saved_page"}
+{"id": "eu-ema-union-product-database", "part": "datasets", "status": 200, "text_chars": 1350, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-ahs-heartworm-incidence-maps", "part": "datasets", "status": 200, "text_chars": 4922, "figures": 9, "missing": [], "verdict": "figures_found"}
+{"id": "us-ofa-disease-statistics-by-breed", "part": "datasets", "status": 200, "text_chars": 1752, "verdict": "no_figures"}
+{"id": "us-morris-grls-data-commons", "part": "datasets", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-shelter-animals-count-data", "part": "datasets", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-capc-prevalence-maps", "part": "datasets", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-aafco-pet-food-nutrient-profiles", "part": "datasets", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-petfinder-api", "part": "datasets", "status": 403, "verdict": "no_saved_page"}
+{"id": "gb-cab-vetmed-resource", "part": "datasets", "status": 403, "verdict": "no_saved_page"}
+{"id": "int-ivis-library", "part": "datasets", "status": 403, "verdict": "no_saved_page"}
+{"id": "gb-wikivet", "part": "datasets", "status": 202, "verdict": "no_saved_page"}
+{"id": "br-lilacs-bvs", "part": "datasets", "status": 403, "verdict": "no_saved_page"}
+{"id": "cn-dog10k-consortium", "part": "datasets", "status": 200, "text_chars": 0, "verdict": "thin_page"}
+{"id": "cn-idog-ngdc", "part": "datasets", "status": 200, "text_chars": 4, "verdict": "thin_page"}
+{"id": "us-ncbi-datasets-dog-genome", "part": "datasets", "status": 200, "text_chars": 165, "verdict": "thin_page"}
+{"id": "us-dryad-puppy-cooperative-communication-dogs-wolves", "part": "datasets", "status": 200, "text_chars": 5731, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "za-dryad-free-roaming-dog-population-dynamics-rabies", "part": "datasets", "status": 200, "text_chars": 5848, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "be-zenodo-antibiotic-use-canine-breeding-surveys", "part": "datasets", "status": 200, "text_chars": 2829, "verdict": "no_figures"}
+{"id": "hu-zenodo-canine-hip-dysplasia-landmark-reliability", "part": "datasets", "status": 200, "text_chars": 4092, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "gb-dogs-trust-generation-pup", "part": "datasets", "status": 200, "text_chars": 10167, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-fediaf-nutritional-guidelines-2025", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 427059, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-fediaf-senior-dog-nutrition-statement", "part": "de-fr-nl-nordic", "status": 200, "verdict": "no_saved_page"}
+{"id": "int-fediaf-code-of-good-labelling-practice", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 4005, "verdict": "no_figures"}
+{"id": "int-eu-commission-dogs-cats-ferrets-movement", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5521, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "int-eu-reg-2026-131-pet-movement", "part": "de-fr-nl-nordic", "status": 202, "verdict": "no_saved_page"}
+{"id": "int-eu-reg-2026-705-pet-passport-models", "part": "de-fr-nl-nordic", "status": 202, "verdict": "no_saved_page"}
+{"id": "int-eu-reg-2026-1818-dog-cat-welfare-traceability", "part": "de-fr-nl-nordic", "status": 202, "verdict": "no_saved_page"}
+{"id": "int-fecava-position-papers", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 9939, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "int-esccap-gl1-worm-control", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 183096, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-esccap-gl3-ectoparasites", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 110717, "verdict": "no_figures"}
+{"id": "int-esccap-gl5-vector-borne", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 158565, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-esccap-gl6-intestinal-protozoa", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 76960, "verdict": "no_figures"}
+{"id": "int-esccap-gl9-travelling-imported-pets", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 75427, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "de-bmjv-tierschutz-hundeverordnung", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 18576, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "de-bmjv-tierschutzgesetz", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 116744, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "de-stikovet-impftabelle-hunde", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 24015, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "de-stikovet-leitlinie-impfung-kleintiere-2025", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 109, "verdict": "thin_page"}
+{"id": "de-tvt-mb197-aufnahme-eines-hundes", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 44127, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "de-tvt-mb141-qualzucht-beim-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 68896, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "de-tvt-mb193-altersbestimmung-welpen", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 29962, "verdict": "no_figures"}
+{"id": "de-tvt-stellungnahme-kastration-huendinnen-rueden", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 15446, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "de-tvt-mb183-vegetarische-ernaehrung", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 14220, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "de-tvt-mb199-tierschutzwidriges-zubehoer-hunde", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 72404, "verdict": "no_figures"}
+{"id": "de-tvt-mb113-hunde-katzen-importe", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 72108, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "de-tvt-mb104-kind-und-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 12212, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "de-tvt-stellungnahme-hundetrainer", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 8355, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "de-lgl-bayern-hunde", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 15384, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "de-lgl-bayern-qualzuchten", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 19506, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "de-quen-qualzucht-datenbank", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 4343, "verdict": "no_figures"}
+{"id": "de-btk-qualzuchten", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 13579, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "de-btk-leitlinien-uebersicht", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 19613, "verdict": "no_figures"}
+{"id": "at-vetmeduni-giftige-gartenpflanzen", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 20997, "verdict": "no_figures"}
+{"id": "at-noe-leitfaden-qualzucht-hunde", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 138898, "verdict": "no_figures"}
+{"id": "at-ris-tierschutzgesetz", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 276824, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "at-ris-2-tierhaltungsverordnung", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 458611, "figures": 8, "missing": ["12.5"], "verdict": "figures_partial"}
+{"id": "at-fachstelle-oesterreichischer-sachkundenachweis-hunde", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 439953, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ch-blv-hunde", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 18488, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "ch-blv-hunde-im-recht", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5512, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ch-blv-merkblatt-hunde-vor-hitze-schuetzen", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 3825, "verdict": "no_figures"}
+{"id": "ch-blv-fachinformation-1-3-zwinger-boxen", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 14632, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ch-blv-reisen-hunde-katzen-frettchen", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 10643, "verdict": "no_figures"}
+{"id": "ch-blv-fachinformation-12-1-zuechten-heimtiere", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 16525, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "ch-blv-merkblatt-tieraerzte-kennzeichnung-mikrochips", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 2509, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "ch-fedlex-tierschutzverordnung", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 1197, "verdict": "no_figures"}
+{"id": "ch-amicus-hundedatenbank", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 11894, "verdict": "no_figures"}
+{"id": "fr-agriculture-certificat-engagement-connaissance", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 13095, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "fr-agriculture-cec-chien-modele", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 27287, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "fr-agriculture-identification-carnivores-domestiques", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 7338, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "fr-agriculture-chiens-categorie-1-2", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 12876, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "fr-agriculture-bien-etre-animaux-compagnie", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 18174, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "fr-i-cad-classement-chiens-2025", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 6111, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "fr-i-cad-regle-3-3-3", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5464, "verdict": "no_figures"}
+{"id": "fr-envt-vegetox-cacaoyer", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 2230, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "fr-vetagro-sup-cnitv", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 10459, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "nl-licg-huisdierenbijsluiter-hond", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 36370, "figures": 3, "missing": ["11"], "verdict": "figures_partial"}
+{"id": "nl-licg-brondocument-hond", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5168, "verdict": "no_figures"}
+{"id": "nl-licg-medische-puppyzaken", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 11349, "figures": 7, "missing": ["16", "39.5"], "verdict": "figures_partial"}
+{"id": "nl-licg-socialisatie-van-de-pup", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 18404, "verdict": "no_figures"}
+{"id": "nl-licg-voeding-normen-en-hoeveelheid", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 19506, "figures": 2, "missing": ["05"], "verdict": "figures_partial"}
+{"id": "nl-licg-voeding-algemeen", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 22241, "verdict": "no_figures"}
+{"id": "nl-licg-castratie-sterilisatie", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 39298, "figures": 9, "missing": [], "verdict": "figures_found"}
+{"id": "nl-licg-artrose", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 9305, "verdict": "no_figures"}
+{"id": "nl-licg-gebitsverzorging", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 9813, "figures": 4, "missing": ["14", "12"], "verdict": "figures_partial"}
+{"id": "nl-licg-pijn-herkennen", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 18934, "verdict": "no_figures"}
+{"id": "nl-licg-overzicht-erfelijke-aandoeningen", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 14781, "verdict": "no_figures"}
+{"id": "nl-licg-hondenbeten-en-agressie", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 4313, "verdict": "no_figures"}
+{"id": "nl-licg-boas-kortsnuitige-honden", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 23280, "verdict": "no_figures"}
+{"id": "nl-licg-alleen-thuis-blijven", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 23284, "verdict": "no_figures"}
+{"id": "nl-licg-houd-uw-hond-gezond", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 25947, "verdict": "no_figures"}
+{"id": "nl-licg-wetgeving-fokken-verkopen", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 9806, "verdict": "no_figures"}
+{"id": "nl-licg-hoera-een-pup-module-2", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 11067, "verdict": "no_figures"}
+{"id": "nl-rvo-welzijn-hond", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 12070, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "nl-rvo-informatieblad-kortsnuitige-hond", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 1436, "verdict": "no_figures"}
+{"id": "nl-rvo-identificatie-registratie-honden", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 3819, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "nl-rvo-honden-uit-het-buitenland", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5315, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "nl-rijksoverheid-kies-bewust-voor-een-hond", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 9591, "verdict": "no_figures"}
+{"id": "nl-wetten-besluit-houders-van-dieren", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 865, "verdict": "no_figures"}
+{"id": "se-jordbruksverket-sa-skoter-du-din-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 45010, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "se-jordbruksverket-hundar", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 1597, "verdict": "no_figures"}
+{"id": "se-skk-ras-berner-sennenhund-2025", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 48870, "verdict": "no_figures"}
+{"id": "se-agria-breed-profiles", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5539, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "se-agria-livslangd-hundraser", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5730, "verdict": "no_figures"}
+{"id": "no-mattilsynet-hund-hub", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 4941, "verdict": "no_figures"}
+{"id": "no-mattilsynet-veiledning-hold-av-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 33618, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "no-mattilsynet-tilsynsveileder-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 45294, "verdict": "no_figures"}
+{"id": "no-mattilsynet-hundeavl", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 4293, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "no-mattilsynet-forbud-avl-cavalier", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 4513, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "no-mattilsynet-kastrering-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5543, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "no-mattilsynet-trening-av-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 14935, "verdict": "no_figures"}
+{"id": "no-mattilsynet-hund-i-varm-bil", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5202, "figures": 13, "missing": [], "verdict": "figures_found"}
+{"id": "no-mattilsynet-hunder-i-kulden", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 3495, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "no-mattilsynet-barn-og-hund-hundevett", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 3730, "verdict": "no_figures"}
+{"id": "no-mattilsynet-nar-avlive-kjaeledyr", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 3557, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "no-mattilsynet-smittevern-kjaeledyr", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 3117, "verdict": "no_figures"}
+{"id": "no-mattilsynet-forbudte-hunderaser", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 3853, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "no-mattilsynet-sjekk-for-du-kjoper-valp", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 4277, "verdict": "no_figures"}
+{"id": "no-mattilsynet-hunde-katteforordningen-genotyper", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 3065, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "dk-fvst-klar-til-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 6463, "verdict": "no_figures"}
+{"id": "dk-fvst-naar-du-skal-koebe-kaeledyr", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 7187, "verdict": "no_figures"}
+{"id": "dk-fvst-hvis-dit-kaeledyr-bliver-sygt", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 7574, "verdict": "no_figures"}
+{"id": "dk-fvst-hvis-dit-kaeledyr-doer", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 6277, "verdict": "no_figures"}
+{"id": "dk-fvst-pas-paa-dyrene-i-sommervarmen", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 8388, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "dk-fvst-maerkning-af-foder-hunde-katte", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 11145, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "dk-dkk-den-foerste-tid-med-hvalpen", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 9551, "verdict": "no_figures"}
+{"id": "dk-dkk-avlskrav-og-avlsanbefalinger", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5956, "verdict": "no_figures"}
+{"id": "dk-dkk-etiske-regler-for-avl", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 8414, "figures": 5, "missing": ["625"], "verdict": "figures_partial"}
+{"id": "fi-ruokavirasto-lemmikkien-matkustus", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 1739, "verdict": "no_figures"}
+{"id": "fi-ruokavirasto-elainten-merkinta-rekisterointi", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 559, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "fi-ruokavirasto-lemmikkielainten-ruoka", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 2587, "verdict": "no_figures"}
+{"id": "fi-ruokavirasto-lemmikkielainten-taudit", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 1457, "verdict": "no_figures"}
+{"id": "fi-kennelliitto-boas-testi", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 21168, "verdict": "no_figures"}
+{"id": "fi-kennelliitto-jalostuksen-tavoiteohjelma-jto", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 7903, "verdict": "no_figures"}
+{"id": "fi-kennelliitto-jalostustietojarjestelma", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 7881, "verdict": "no_figures"}
+{"id": "fi-kennelliitto-elainten-hyvinvointilaki", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 16122, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "is-mast-hundahald", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 23434, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "is-mast-merking-og-skraning-hunda", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 12229, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "is-mast-umonnun-og-sjukdomavarnir", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 19806, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "is-mast-innflutningur-hunda", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 31046, "verdict": "no_figures"}
+{"id": "de-esccap-hunde-aus-dem-ausland", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 2370, "verdict": "no_figures"}
+{"id": "de-esccap-zecken", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 4161, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "de-esccap-lungenwuermer-beim-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 11194, "verdict": "no_figures"}
+{"id": "ch-esccap-gl1-helminthen-2026", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 338147, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "dk-esccap-mg1-ormekontrol", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 80102, "verdict": "no_figures"}
+{"id": "fr-esccap-viande-crue", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 6690, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "fr-esccap-recommandations-parasites", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 10446, "verdict": "no_figures"}
+{"id": "fr-esccap-tiques", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 10855, "verdict": "no_figures"}
+{"id": "fr-esccap-angiostrongylose", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5451, "verdict": "no_figures"}
+{"id": "se-sva-vaccination-av-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 14534, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "se-sva-kop-av-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 21432, "verdict": "no_figures"}
+{"id": "se-sva-hundar-i-vard-och-omsorg", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 14651, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "de-tierschutzbund-hundehaltung", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 14582, "figures": 1, "missing": ["10.6"], "verdict": "figures_missing"}
+{"id": "de-tierschutzbund-hunde-richtig-ernaehren", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 9696, "verdict": "no_figures"}
+{"id": "de-tierschutzbund-kupierverbot", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 9003, "verdict": "no_figures"}
+{"id": "de-tierschutzbund-listenhunde", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 9786, "verdict": "no_figures"}
+{"id": "dk-dyrenes-beskyttelse-hund", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 6780, "verdict": "no_figures"}
+{"id": "int-ema-union-product-database-veterinary", "part": "de-fr-nl-nordic", "status": 200, "verdict": "no_saved_page"}
+{"id": "be-vlaanderen-huisdierwijzer-hond", "part": "de-fr-nl-nordic", "status": 403, "verdict": "no_saved_page"}
+{"id": "be-vlaanderen-hond-deels-buiten", "part": "de-fr-nl-nordic", "status": 403, "verdict": "no_saved_page"}
+{"id": "be-vlaanderen-hond-castreren-steriliseren", "part": "de-fr-nl-nordic", "status": 403, "verdict": "no_saved_page"}
+{"id": "be-vlaanderen-honden-en-vakantie", "part": "de-fr-nl-nordic", "status": 403, "verdict": "no_saved_page"}
+{"id": "be-vlaanderen-grasaren-hond", "part": "de-fr-nl-nordic", "status": 403, "verdict": "no_saved_page"}
+{"id": "be-vlaanderen-aankoop-of-adoptie-huisdier", "part": "de-fr-nl-nordic", "status": 403, "verdict": "no_saved_page"}
+{"id": "be-vlaanderen-honden-en-katten-kweken", "part": "de-fr-nl-nordic", "status": 403, "verdict": "no_saved_page"}
+{"id": "be-vlaanderen-huisdieren-verhandelen-of-weggeven", "part": "de-fr-nl-nordic", "status": 403, "verdict": "no_saved_page"}
+{"id": "be-vlaanderen-teckel-populairste-hondenras-2025", "part": "de-fr-nl-nordic", "status": 403, "verdict": "no_saved_page"}
+{"id": "ch-svk-impfempfehlungen-2022", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 24918, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ch-svk-massnahmenkatalog-kurzkoepfigkeit", "part": "de-fr-nl-nordic", "status": 200, "text_chars": 5275, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "pl-sejm-ustawa-ochronie-zwierzat-2026", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 112333, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "pl-sejm-ustawa-kropik-2026", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 78323, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "pl-giw-szczepienie-wscieklizna", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 8537, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "pl-giw-odpowiedz-rpo-szczepienia-psow-2026", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 6249, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "hu-nebih-kutyakoteleseg-utmutato", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 136555, "figures": 2, "missing": ["48"], "verdict": "figures_partial"}
+{"id": "hu-njt-41-2010-kedvtelesbol-tartott-allatok", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 63458, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "cz-zakonyprolidi-246-1992-ochrana-zvirat", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 295982, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "cz-zakonyprolidi-21-2013-vyhlaska-chov-psu-a-koceks", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 7133, "figures": 14, "missing": ["14", "17"], "verdict": "figures_partial"}
+{"id": "cz-svs-spusteni-centralni-evidence-psu", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 6917, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "cz-svs-cestovani-se-zviraty-zajmovy-chov", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 17879, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "cz-svs-oznamovaci-povinnost-3-feny", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 13231, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "cz-registrpsu-centralni-evidence-psu", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 6067, "verdict": "no_figures"}
+{"id": "sk-slovlex-282-2002-podmienky-drzania-psov", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 11762, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "sk-svps-crsz-zriadovacia-listina", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 21328, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "sk-svps-narodny-program-besnota-2022-2023", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 85885, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "si-gov-oznacitev-in-prijava-hisnih-zivali", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 9723, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "si-gov-centralni-register-hisnih-zivali", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 5243, "verdict": "no_figures"}
+{"id": "si-gov-steklina", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 14839, "verdict": "no_figures"}
+{"id": "hr-nn-102-2017-zakon-o-zastiti-zivotinja", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 120393, "figures": 4, "missing": ["2019", "2024"], "verdict": "figures_partial"}
+{"id": "ro-ansvsa-ordin-1-2014-identificare-caini-cu-stapan", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 34626, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gr-n4830-2021-zoa-syntrofias-argos", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 191386, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gr-pet-gov-faq-emzs", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 15211, "figures": 1, "missing": ["11"], "verdict": "figures_missing"}
+{"id": "bg-corhv-novi-pravila-kucheta-kotki-2026", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 13798, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "ru-fz-498-otvetstvennoe-obrashchenie-s-zhivotnymi", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 50559, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "ua-dpss-normy-zakonodavstva-shchodo-sobak-2026", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 24006, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "tr-mevzuat-5199-hayvanlari-koruma-kanunu", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 49704, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "tr-yonetmelik-kedi-kopek-kimliklendirme", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 32626, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "tr-tarimorman-sahipli-hayvanlarin-dijital-kimliklendirilmesi", "part": "ee-ru-tr-me-africa", "status": 0, "verdict": "no_saved_page"}
+{"id": "il-moag-dog-supervision-law-2002", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 33731, "verdict": "no_figures"}
+{"id": "il-moag-dog-supervision-regulations-2005", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 53695, "figures": 1, "missing": ["2.5"], "verdict": "figures_missing"}
+{"id": "il-moag-rabies-questions-answers-2026", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 30711, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ae-uportal-dangerous-animals-dog-licence", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 2739, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "eg-law-29-2023-dangerous-animals-and-dogs", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 4114, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "ma-onssa-rage-one-health-presentation-2022", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 15798, "figures": 11, "missing": [], "verdict": "figures_found"}
+{"id": "ma-onssa-outils-programme-rage-canine-2025", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 11739, "figures": 11, "missing": [], "verdict": "figures_found"}
+{"id": "ir-moh-pasteur-dastoor-amal-heyvan-gazidegi-hari-1398", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 97718, "figures": 2, "missing": ["44", "2015"], "verdict": "figures_missing"}
+{"id": "hu-elte-senior-family-dog-project", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 11349, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "hu-elte-family-dog-project", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 24437, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "pl-zkwp-baza-badan-obowiazkowych", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 13532, "verdict": "no_figures"}
+{"id": "cz-cmku-zapisni-rad-2025", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 51087, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "int-mission-rabies-about-rabies", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 2550, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "int-mission-rabies-tanzania", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 2344, "figures": 4, "missing": ["2016"], "verdict": "figures_partial"}
+{"id": "ke-moh-moa-strategic-plan-rabies-elimination-woah-2019", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 11225, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "ke-kenyalaw-prevention-of-cruelty-to-animals-act", "part": "ee-ru-tr-me-africa", "status": 202, "verdict": "no_saved_page"}
+{"id": "ke-kenyalaw-nairobi-dog-control-and-welfare-act-2015", "part": "ee-ru-tr-me-africa", "status": 202, "verdict": "no_saved_page"}
+{"id": "pl-pslwmz-wsava-wytyczne-szczepien-2024", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 274988, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "pl-pslwmz-eu-wytyczne-odpowiedzialnej-hodowli-psow", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 141756, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "pl-pslwmz-fecava-udar-cieplny", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 2325, "verdict": "no_figures"}
+{"id": "pl-pslwmz-fecava-choroby-wektorowe-psow", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 147428, "figures": 8, "missing": ["2.5"], "verdict": "figures_partial"}
+{"id": "pl-pslwmz-asv-standardy-opieki-schroniska", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 334453, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "pl-pslwmz-recover-resuscytacja-noworodkow", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 179498, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "pl-pslwmz-fediaf-wytyczne-zywieniowe-2025", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 457388, "figures": 5, "missing": ["0.75"], "verdict": "figures_partial"}
+{"id": "pl-pslwmz-eu-wytyczne-przewozu-ladowego-psow-i-kotow", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 97317, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "ee-pta-lemmikloomad-kiipimine-ja-registreerimine", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 7131, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ee-pta-lemmikloomad-marutaud", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 21075, "verdict": "no_figures"}
+{"id": "ee-pta-lemmikloomade-ost-muuk-vedu", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 16765, "verdict": "no_figures"}
+{"id": "lv-pvd-majdzivnieku-turetajiem", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 41628, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "pl-sejm-ustawa-o-zdrowiu-zwierzat-2025", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 376821, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "cz-zakonyprolidi-166-1999-veterinarni-zakon", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 431858, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "hu-njt-1998-28-allatvedelmi-torveny", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 98225, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "rs-paragraf-zakon-o-dobrobiti-zivotinja-2009", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 88453, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ua-rada-3447-iv-zakon-zahyst-tvaryn", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 63506, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "ru-fsvps-vyvoz-zhivotnogo-za-rubezh", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 18513, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "gr-hvms-katefthyntiries-odigies", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 5422, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "ro-cmv-guvern-oug-55-2002-caini-periculosi-sau-agresivi", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 19674, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ro-cmv-ghid-eutanasie-animalelor", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 154506, "figures": 1, "missing": ["36"], "verdict": "figures_missing"}
+{"id": "ro-cmv-hg-1059-2013-norme-oug-155-caini-fara-stapan", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 60749, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "il-moag-legal-opinion-dangerous-dog-classification-2021", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 11007, "verdict": "no_figures"}
+{"id": "int-woah-rabies-disease-page", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 31414, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "pl-giw-podroze-ze-zwierzetami-towarzyszacymi", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 8415, "verdict": "no_figures"}
+{"id": "pl-giw-zwierzeta-domowe-psy-agresywne", "part": "ee-ru-tr-me-africa", "status": 200, "text_chars": 6369, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "es-boe-ley-7-2023-bienestar-animal", "part": "es-pt-it-latam", "status": 200, "text_chars": 190869, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "es-dsca-faq-ley-7-2023", "part": "es-pt-it-latam", "status": 200, "text_chars": 13523, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "es-dsca-proyecto-real-decreto-reglamento-ley-7-2023", "part": "es-pt-it-latam", "status": 200, "text_chars": 226696, "figures": 1, "missing": ["89"], "verdict": "figures_missing"}
+{"id": "es-aemps-guia-manejo-clinico-leishmaniosis-2026", "part": "es-pt-it-latam", "status": 200, "text_chars": 42817, "verdict": "no_figures"}
+{"id": "es-cimavet-aemps-medicamentos-veterinarios", "part": "es-pt-it-latam", "status": 200, "text_chars": 88, "verdict": "thin_page"}
+{"id": "es-mapa-viajar-con-perros-gatos-hurones", "part": "es-pt-it-latam", "status": 200, "text_chars": 17195, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "es-mapa-preguntas-frecuentes-viajar-mascotas", "part": "es-pt-it-latam", "status": 200, "text_chars": 6845, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "es-rsce-displasia-cadera-codo", "part": "es-pt-it-latam", "status": 200, "text_chars": 8332, "verdict": "no_figures"}
+{"id": "es-anfaac-datos-sectoriales-mascotas", "part": "es-pt-it-latam", "status": 200, "text_chars": 4068, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "es-colvet-infografia-leptospirosis", "part": "es-pt-it-latam", "status": 200, "text_chars": 7468, "verdict": "no_figures"}
+{"id": "es-colvet-infografia-parasitos", "part": "es-pt-it-latam", "status": 200, "text_chars": 9893, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-guias-vacunacion-2024-es", "part": "es-pt-it-latam", "status": 200, "text_chars": 243560, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-diretrizes-vacinacao-2024-pt", "part": "es-pt-it-latam", "status": 200, "text_chars": 305258, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "br-ms-manual-vigilancia-controle-leishmaniose-visceral-2026", "part": "es-pt-it-latam", "status": 200, "text_chars": 328060, "figures": 1, "missing": ["139"], "verdict": "figures_missing"}
+{"id": "br-cfmv-perguntas-respostas-leishmaniose-visceral-canina", "part": "es-pt-it-latam", "status": 200, "text_chars": 27625, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "pt-dgav-raiva", "part": "es-pt-it-latam", "status": 200, "text_chars": 10382, "figures": 4, "missing": ["10.00", "1.00", "2.50"], "verdict": "figures_partial"}
+{"id": "pt-dgav-identificacao-caes-gatos-furoes", "part": "es-pt-it-latam", "status": 200, "text_chars": 2684, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "pt-siac-legislacao-identificacao", "part": "es-pt-it-latam", "status": 200, "text_chars": 9313, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "pt-siac-obrigacoes-titular", "part": "es-pt-it-latam", "status": 200, "text_chars": 1885, "verdict": "no_figures"}
+{"id": "pt-dgav-caes-perigosos-informacoes-gerais", "part": "es-pt-it-latam", "status": 200, "text_chars": 4831, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "pt-dgav-folheto-caes-perigosos-obrigacoes", "part": "es-pt-it-latam", "status": 200, "text_chars": 8685, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "pt-dgav-bem-estar-legislacao", "part": "es-pt-it-latam", "status": 200, "text_chars": 4588, "figures": 11, "missing": [], "verdict": "figures_found"}
+{"id": "pt-dgav-detencao-animais-companhia", "part": "es-pt-it-latam", "status": 200, "text_chars": 2385, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "pt-dgav-zoonoses", "part": "es-pt-it-latam", "status": 200, "text_chars": 2666, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "pt-dgav-folheto-esterilizacao-2025", "part": "es-pt-it-latam", "status": 200, "text_chars": 5166, "verdict": "no_figures"}
+{"id": "pt-dgav-folheto-nao-abandono-2025", "part": "es-pt-it-latam", "status": 200, "text_chars": 4152, "verdict": "no_figures"}
+{"id": "pt-dgav-folheto-adotar-um-animal-2017", "part": "es-pt-it-latam", "status": 200, "text_chars": 8497, "verdict": "no_figures"}
+{"id": "pt-dgav-viajar-para-portugal-caes-gatos-furoes-2026", "part": "es-pt-it-latam", "status": 200, "text_chars": 8421, "figures": 9, "missing": ["0.5"], "verdict": "figures_partial"}
+{"id": "pt-dgav-relatorio-centros-recolha-oficial", "part": "es-pt-it-latam", "status": 200, "text_chars": 3098, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "pt-dgav-vaiviajar-animais-de-companhia", "part": "es-pt-it-latam", "status": 200, "text_chars": 2976, "verdict": "no_figures"}
+{"id": "pt-apmveac-associacao-medicos-veterinarios-animais-companhia", "part": "es-pt-it-latam", "status": 403, "verdict": "no_saved_page"}
+{"id": "pt-cpc-clube-portugues-de-canicultura", "part": "es-pt-it-latam", "status": 403, "verdict": "no_saved_page"}
+{"id": "it-normattiva-legge-281-1991-animali-affezione", "part": "es-pt-it-latam", "status": 200, "text_chars": 3805, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "it-normattiva-dlgs-134-2022-identificazione-registrazione-animali", "part": "es-pt-it-latam", "status": 200, "text_chars": 65729, "figures": 9, "missing": [], "verdict": "figures_found"}
+{"id": "it-normattiva-legge-82-2025-reati-contro-animali", "part": "es-pt-it-latam", "status": 200, "text_chars": 3942, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "it-gu-ordinanza-6-agosto-2013-aggressione-cani", "part": "es-pt-it-latam", "status": 200, "text_chars": 945, "verdict": "no_figures"}
+{"id": "it-salute-possesso-responsabile", "part": "es-pt-it-latam", "status": 200, "text_chars": 509, "verdict": "no_figures"}
+{"id": "it-salute-banca-dati-anagrafe-animali-affezione", "part": "es-pt-it-latam", "status": 200, "text_chars": 509, "verdict": "no_figures"}
+{"id": "it-salute-leishmaniosi-sanita-animale", "part": "es-pt-it-latam", "status": 200, "text_chars": 509, "verdict": "no_figures"}
+{"id": "it-izsve-percorsi-diagnostici-leishmaniosi-canina", "part": "es-pt-it-latam", "status": 200, "text_chars": 9929, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "it-izsve-avvelenamenti", "part": "es-pt-it-latam", "status": 200, "text_chars": 26956, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "it-izsve-animali-da-compagnia-zoonosi", "part": "es-pt-it-latam", "status": 200, "text_chars": 24652, "verdict": "no_figures"}
+{"id": "it-izsve-benessere-animali-compagnia", "part": "es-pt-it-latam", "status": 200, "text_chars": 31480, "figures": 10, "missing": [], "verdict": "figures_found"}
+{"id": "it-assalco-rapporto-assalco-zoomark-2026", "part": "es-pt-it-latam", "status": 200, "text_chars": 142226, "figures": 7, "missing": ["28.7", "1.2"], "verdict": "figures_partial"}
+{"id": "it-assalco-quanti-animali-da-compagnia", "part": "es-pt-it-latam", "status": 200, "text_chars": 3646, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "it-scivac-linee-guida", "part": "es-pt-it-latam", "status": 200, "text_chars": 6035, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "it-fnovi-codice-deontologico", "part": "es-pt-it-latam", "status": 200, "text_chars": 45987, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "br-cfmv-resolucao-877-2008-cirurgias-mutilantes", "part": "es-pt-it-latam", "status": 200, "text_chars": 43886, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "br-cfmv-resolucao-1595-2024-altera-877", "part": "es-pt-it-latam", "status": 200, "text_chars": 8011, "verdict": "no_figures"}
+{"id": "br-cfmv-resolucao-1000-2012-eutanasia", "part": "es-pt-it-latam", "status": 200, "text_chars": 19870, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "br-cfmv-guia-brasileiro-boas-praticas-eutanasia", "part": "es-pt-it-latam", "status": 200, "text_chars": 72400, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "br-planalto-lei-14064-2020-maus-tratos-caes-gatos", "part": "es-pt-it-latam", "status": 200, "text_chars": 1556, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "br-ibge-pns-2019-domicilios-animais", "part": "es-pt-it-latam", "status": 200, "text_chars": 287942, "figures": 11, "missing": ["46.1", "33.8", "44.3", "57.4", "37.6", "39.4", "72.0", "75.4"], "verdict": "figures_partial"}
+{"id": "br-mapa-in-30-2009-alimentos-animais-companhia", "part": "es-pt-it-latam", "status": 200, "text_chars": 42418, "verdict": "no_figures"}
+{"id": "br-ms-raiva", "part": "es-pt-it-latam", "status": 200, "text_chars": 19350, "verdict": "no_figures"}
+{"id": "br-ms-leishmaniose-visceral", "part": "es-pt-it-latam", "status": 200, "text_chars": 15002, "verdict": "no_figures"}
+{"id": "br-pbh-leishmaniose-visceral-canina", "part": "es-pt-it-latam", "status": 200, "text_chars": 36137, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "cl-bcn-ley-21020-tenencia-responsable-mascotas", "part": "es-pt-it-latam", "status": 200, "text_chars": 38899, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "cl-bcn-decreto-1007-reglamento-ley-21020", "part": "es-pt-it-latam", "status": 200, "text_chars": 105520, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "cl-chileatiende-inscripcion-registro-nacional-mascotas", "part": "es-pt-it-latam", "status": 200, "text_chars": 4889, "verdict": "no_figures"}
+{"id": "ar-senasa-procedimiento-viajar-exterior-perros-gatos", "part": "es-pt-it-latam", "status": 200, "text_chars": 4447, "verdict": "no_figures"}
+{"id": "ar-senasa-preguntas-frecuentes-traslado-perros-gatos", "part": "es-pt-it-latam", "status": 200, "text_chars": 9541, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ar-senasa-costo-tramite-cvi-mascotas", "part": "es-pt-it-latam", "status": 200, "text_chars": 3635, "figures": 9, "missing": ["2829.81", "30243.17", "57656.53"], "verdict": "figures_partial"}
+{"id": "co-senado-ley-1774-2016-animales-seres-sintientes", "part": "es-pt-it-latam", "status": 200, "text_chars": 11350, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "co-senado-ley-2054-2020-animales-abandonados-centros-bienestar", "part": "es-pt-it-latam", "status": 200, "text_chars": 10157, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "uy-impo-ley-18471-proteccion-bienestar-tenencia-animales", "part": "es-pt-it-latam", "status": 200, "text_chars": 25781, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "pe-congreso-ley-30407-proteccion-bienestar-animal", "part": "es-pt-it-latam", "status": 200, "text_chars": 6, "verdict": "thin_page"}
+{"id": "int-paho-rabia-tema", "part": "es-pt-it-latam", "status": 200, "text_chars": 8707, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-paho-flujograma-rabia-pre-postexposicion", "part": "es-pt-it-latam", "status": 200, "text_chars": 2903, "verdict": "no_figures"}
+{"id": "int-paho-chile-rabia-historia-eliminacion", "part": "es-pt-it-latam", "status": 200, "text_chars": 10552, "figures": 1, "missing": ["1990"], "verdict": "figures_missing"}
+{"id": "int-paho-redipra-reunion-directores-rabia", "part": "es-pt-it-latam", "status": 200, "text_chars": 5331, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "int-paho-curso-virtual-profilaxis-rabia", "part": "es-pt-it-latam", "status": 200, "text_chars": 5928, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-who-rabia-nota-descriptiva-es", "part": "es-pt-it-latam", "status": 200, "text_chars": 18395, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "es-pran-guia-pioderma-canino-2026", "part": "es-pt-it-latam", "status": 200, "text_chars": 45552, "figures": 3, "missing": ["12.5"], "verdict": "figures_partial"}
+{"id": "es-pran-guia-complejo-respiratorio-infeccioso-canino-circ-2026", "part": "es-pt-it-latam", "status": 200, "text_chars": 17106, "figures": 7, "missing": ["12.5"], "verdict": "figures_partial"}
+{"id": "es-pran-guia-infecciones-respiratorias-vias-bajas-2026", "part": "es-pt-it-latam", "status": 200, "text_chars": 30743, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "es-pran-guia-terapeutica-antimicrobianos-veterinarios-app", "part": "es-pt-it-latam", "status": 200, "text_chars": 3912, "verdict": "no_figures"}
+{"id": "es-pran-guias-manejo-clinico-veterinaria-indice", "part": "es-pt-it-latam", "status": 200, "text_chars": 6243, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "es-boe-real-decreto-287-2002-perros-potencialmente-peligrosos", "part": "es-pt-it-latam", "status": 200, "text_chars": 18158, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "es-boe-ley-50-1999-animales-potencialmente-peligrosos", "part": "es-pt-it-latam", "status": 200, "text_chars": 26877, "verdict": "no_figures"}
+{"id": "int-leishvet-publicaciones", "part": "es-pt-it-latam", "status": 200, "text_chars": 2627, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "cl-sag-ingreso-perros-gatos-mascotas-autorizacion-sanitaria", "part": "es-pt-it-latam", "status": 200, "text_chars": 8878, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "cl-sag-ingreso-salida-mascotas-especies-protegidas", "part": "es-pt-it-latam", "status": 200, "text_chars": 7078, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "co-ica-abc-ingreso-mascotas-colombia", "part": "es-pt-it-latam", "status": 200, "text_chars": 8305, "verdict": "no_figures"}
+{"id": "cr-senasa-resolucion-microchip-perros-gatos-2027", "part": "es-pt-it-latam", "status": 200, "text_chars": 12174, "figures": 7, "missing": ["12"], "verdict": "figures_partial"}
+{"id": "es-esccap-guia-1-control-de-vermes-perros-gatos", "part": "es-pt-it-latam", "status": 200, "text_chars": 154244, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "es-esccap-guia-2-micosis-superficiales-perros-gatos", "part": "es-pt-it-latam", "status": 200, "text_chars": 89392, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "es-esccap-guia-3-control-ectoparasitos-perros-gatos", "part": "es-pt-it-latam", "status": 200, "text_chars": 120317, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "es-esccap-guia-5-enfermedades-transmitidas-por-vectores", "part": "es-pt-it-latam", "status": 200, "text_chars": 3602, "verdict": "no_figures"}
+{"id": "es-esccap-tablas-antiparasitarios-2026", "part": "es-pt-it-latam", "status": 200, "text_chars": 3577, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-troccap-directrices-endoparasitos-caninos-es", "part": "es-pt-it-latam", "status": 200, "text_chars": 157211, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-troccap-diretrizes-endoparasitos-caninos-pt", "part": "es-pt-it-latam", "status": 200, "text_chars": 153585, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-troccap-directrices-ectoparasitos-perros-gatos-es", "part": "es-pt-it-latam", "status": 200, "text_chars": 92490, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-troccap-diretrizes-ectoparasitos-pt", "part": "es-pt-it-latam", "status": 200, "text_chars": 91596, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "es-fundacion-affinity-estudio-abandono-adopcion", "part": "es-pt-it-latam", "status": 200, "text_chars": 6185, "figures": 9, "missing": ["592"], "verdict": "figures_partial"}
+{"id": "uy-impo-decreto-204-2017-reglamento-ley-18471", "part": "es-pt-it-latam", "status": 200, "text_chars": 19950, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "cl-bcn-ley-20380-proteccion-animales", "part": "es-pt-it-latam", "status": 200, "text_chars": 14733, "verdict": "no_figures"}
+{"id": "br-cfmv-resolucao-1236-2018-crueldade-abuso-maus-tratos", "part": "es-pt-it-latam", "status": 200, "text_chars": 88683, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "it-izsve-percorsi-diagnostici-enteriti-cane-cucciolo", "part": "es-pt-it-latam", "status": 200, "text_chars": 10748, "verdict": "no_figures"}
+{"id": "it-izsve-percorsi-diagnostici-infezioni-tratto-urinario", "part": "es-pt-it-latam", "status": 200, "text_chars": 11333, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "it-izsve-percorsi-diagnostici-leptospirosi-canina", "part": "es-pt-it-latam", "status": 200, "text_chars": 9326, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "it-izsve-percorsi-diagnostici-otite-cane-gatto", "part": "es-pt-it-latam", "status": 200, "text_chars": 9821, "verdict": "no_figures"}
+{"id": "it-izsve-percorsi-diagnostici-sindrome-abortigena-cane", "part": "es-pt-it-latam", "status": 200, "text_chars": 4859, "verdict": "no_figures"}
+{"id": "it-izsve-appunti-di-scienza-avvelenamenti", "part": "es-pt-it-latam", "status": 200, "text_chars": 40044, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "pt-dgav-leishmaniose-cao", "part": "es-pt-it-latam", "status": 200, "text_chars": 2800, "verdict": "no_figures"}
+{"id": "pt-dgav-sarnas", "part": "es-pt-it-latam", "status": 200, "text_chars": 2859, "verdict": "no_figures"}
+{"id": "pt-dgav-equinococose-hidatidose", "part": "es-pt-it-latam", "status": 200, "text_chars": 4931, "verdict": "no_figures"}
+{"id": "pt-dgav-dermatofitoses", "part": "es-pt-it-latam", "status": 200, "text_chars": 3344, "verdict": "no_figures"}
+{"id": "mx-cdmx-ley-proteccion-bienestar-animales", "part": "es-pt-it-latam", "status": 200, "text_chars": 287337, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-body-condition-score-perro-es", "part": "es-pt-it-latam", "status": 200, "text_chars": 1, "verdict": "thin_page"}
+{"id": "int-wsava-body-condition-score-cao-pt", "part": "es-pt-it-latam", "status": 200, "text_chars": 5418, "verdict": "no_figures"}
+{"id": "pe-congreso-ley-27596-regimen-juridico-canes", "part": "es-pt-it-latam", "status": 200, "text_chars": 28030, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "es-colvet-infografia-tenencia-responsable", "part": "es-pt-it-latam", "status": 200, "text_chars": 1, "verdict": "thin_page"}
+{"id": "ng-faolex-nsp-dog-rabies-2022-2026", "part": "gap-africa-mena", "status": 200, "text_chars": 110123, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "ng-enugu-state-dogs-law-cap-36", "part": "gap-africa-mena", "status": 200, "text_chars": 26624, "verdict": "no_figures"}
+{"id": "ng-woah-mass-dog-vaccination-campaign-nigeria-2020", "part": "gap-africa-mena", "status": 200, "text_chars": 31095, "figures": 9, "missing": [], "verdict": "figures_found"}
+{"id": "ug-maaf-national-rabies-elimination-strategy-2025", "part": "gap-africa-mena", "status": 200, "text_chars": 285639, "figures": 10, "missing": [], "verdict": "figures_found"}
+{"id": "ug-maaf-dogs-and-cats-import-export-vaccination", "part": "gap-africa-mena", "status": 200, "text_chars": 12837, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "ug-rabies-act-cap-44", "part": "gap-africa-mena", "status": 200, "text_chars": 7763, "verdict": "no_figures"}
+{"id": "ug-rabies-prohibition-of-entry-order", "part": "gap-africa-mena", "status": 200, "text_chars": 780, "verdict": "no_figures"}
+{"id": "et-faolex-national-rabies-strategy-2018-2030", "part": "gap-africa-mena", "status": 200, "text_chars": 236484, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "tz-national-rabies-control-strategy-2019", "part": "gap-africa-mena", "status": 200, "text_chars": 175892, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "tz-animal-welfare-act-2008", "part": "gap-africa-mena", "status": 200, "text_chars": 49912, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "ke-animal-diseases-rules-1968", "part": "gap-africa-mena", "status": 200, "text_chars": 42998, "verdict": "no_figures"}
+{"id": "int-woah-africa-100-years-rabies-kenya", "part": "gap-africa-mena", "status": 200, "text_chars": 8149, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "er-woah-eritrea-national-strategic-plan-rabies", "part": "gap-africa-mena", "status": 200, "text_chars": 44854, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "mg-woah-campagne-vaccination-antirabique-madagascar-2020", "part": "gap-africa-mena", "status": 200, "text_chars": 4068, "figures": 12, "missing": [], "verdict": "figures_found"}
+{"id": "int-garc-gabon-rabies-assessment-2020", "part": "gap-africa-mena", "status": 200, "text_chars": 425323, "figures": 7, "missing": ["100"], "verdict": "figures_partial"}
+{"id": "mu-faolex-control-of-stray-dogs-act-2000", "part": "gap-africa-mena", "status": 200, "text_chars": 9780, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "mu-woah-ramprogus-animal-welfare-2024", "part": "gap-africa-mena", "status": 200, "text_chars": 8027, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "mu-msaw-dog-breeder-permit", "part": "gap-africa-mena", "status": 200, "text_chars": 7371, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "zm-faolex-control-of-dogs-act-cap-247", "part": "gap-africa-mena", "status": 200, "text_chars": 28714, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "zm-faolex-control-of-dogs-inoculation-regulations-cap-247", "part": "gap-africa-mena", "status": 200, "text_chars": 10226, "verdict": "no_figures"}
+{"id": "zm-woah-mululuma-rabies-2024", "part": "gap-africa-mena", "status": 200, "text_chars": 6275, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "na-lac-animal-health-regulations-2018", "part": "gap-africa-mena", "status": 200, "text_chars": 174343, "figures": 9, "missing": [], "verdict": "figures_found"}
+{"id": "bw-dvs-import-export-permits-brochure", "part": "gap-africa-mena", "status": 200, "text_chars": 14333, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "dz-woah-situation-rage-2021", "part": "gap-africa-mena", "status": 200, "text_chars": 9906, "figures": 16, "missing": [], "verdict": "figures_found"}
+{"id": "dz-woah-minagri-rage-2019", "part": "gap-africa-mena", "status": 200, "text_chars": 11441, "figures": 14, "missing": [], "verdict": "figures_found"}
+{"id": "dz-woah-zenikhri-rage-2025", "part": "gap-africa-mena", "status": 200, "text_chars": 9327, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "dz-woah-mahiout-rage-2025", "part": "gap-africa-mena", "status": 200, "text_chars": 27341, "figures": 14, "missing": [], "verdict": "figures_found"}
+{"id": "ma-onssa-arrete-2271-13-rage", "part": "gap-africa-mena", "status": 200, "text_chars": 17358, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "ma-onssa-import-chiens-chats", "part": "gap-africa-mena", "status": 200, "text_chars": 4575, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "ma-woah-aghmir-chiens-errants-2025", "part": "gap-africa-mena", "status": 200, "text_chars": 21361, "figures": 7, "missing": ["76"], "verdict": "figures_partial"}
+{"id": "eg-dar-alifta-ruling-keeping-dog-in-house", "part": "gap-africa-mena", "status": 200, "text_chars": 3435, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "eg-woah-egypt-one-health-plan-2025", "part": "gap-africa-mena", "status": 200, "text_chars": 11157, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ae-moccae-import-of-pets-cats-dogs", "part": "gap-africa-mena", "status": 200, "text_chars": 17279, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "ae-faolex-ministerial-decree-64-2005-import-pets", "part": "gap-africa-mena", "status": 200, "text_chars": 5454, "verdict": "no_figures"}
+{"id": "ae-federal-law-22-2016-dangerous-animals", "part": "gap-africa-mena", "status": 200, "text_chars": 24495, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "ae-moccae-ministerial-resolution-109-2021", "part": "gap-africa-mena", "status": 200, "text_chars": 12084, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "sa-mewa-pets-entry-exit-permit-manual", "part": "gap-africa-mena", "status": 200, "text_chars": 4069, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "sa-mewa-pets-export-permit-manual", "part": "gap-africa-mena", "status": 200, "text_chars": 4122, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "om-customs-veterinary-permit-import-dogs-cats", "part": "gap-africa-mena", "status": 200, "text_chars": 3170, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "om-airports-pets", "part": "gap-africa-mena", "status": 200, "text_chars": 5487, "verdict": "no_figures"}
+{"id": "rw-rbc-national-rabies-elimination-strategy-2026-2030", "part": "gap-africa-mena", "status": 0, "verdict": "no_saved_page"}
+{"id": "kr-nias-senior-dog-nutrition", "part": "gap-eastasia-senior", "status": 200, "text_chars": 1995, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "kr-nias-dog-obesity-management", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2033, "verdict": "no_figures"}
+{"id": "kr-nias-dog-dental-care", "part": "gap-eastasia-senior", "status": 200, "text_chars": 1721, "verdict": "no_figures"}
+{"id": "kr-nias-dog-heartworm", "part": "gap-eastasia-senior", "status": 200, "text_chars": 1939, "verdict": "no_figures"}
+{"id": "kr-nias-dog-ticks-mange", "part": "gap-eastasia-senior", "status": 200, "text_chars": 1749, "verdict": "no_figures"}
+{"id": "kr-nias-dog-heatstroke", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2076, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "kr-nias-dog-nutrients-needed", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3335, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "kr-nias-dog-growth-nutrition", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2249, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "kr-nias-adult-dog-care", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2495, "verdict": "no_figures"}
+{"id": "kr-nias-dog-exercise-walks", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2798, "verdict": "no_figures"}
+{"id": "kr-nias-last-farewell-preparation", "part": "gap-eastasia-senior", "status": 200, "text_chars": 1818, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "kr-nias-dog-health-knowledge", "part": "gap-eastasia-senior", "status": 200, "text_chars": 4729, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "kr-nias-pet-health-checkup-by-life-stage", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3089, "verdict": "no_figures"}
+{"id": "kr-nias-basic-keeping-rules", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3239, "verdict": "no_figures"}
+{"id": "kr-snu-vmth-health-checkup", "part": "gap-eastasia-senior", "status": 200, "text_chars": 6967, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "kr-snu-vmth-internal-medicine-clinics", "part": "gap-eastasia-senior", "status": 200, "text_chars": 12320, "verdict": "no_figures"}
+{"id": "kr-snu-vmth-ophthalmology-dentistry", "part": "gap-eastasia-senior", "status": 200, "text_chars": 5034, "verdict": "no_figures"}
+{"id": "kr-snu-vmth-emergency-medicine", "part": "gap-eastasia-senior", "status": 200, "text_chars": 4051, "verdict": "no_figures"}
+{"id": "kr-kca-pet-insurance-consumer-issues-report-141", "part": "gap-eastasia-senior", "status": 200, "text_chars": 19261, "figures": 12, "missing": [], "verdict": "figures_found"}
+{"id": "jp-jvma-small-animal-medical-ethics-guideline", "part": "gap-eastasia-senior", "status": 200, "text_chars": 8929, "figures": 7, "missing": ["2002", "2004", "2007", "2016", "03"], "verdict": "figures_partial"}
+{"id": "jp-jvma-remote-care-guideline-2022", "part": "gap-eastasia-senior", "status": 200, "text_chars": 28283, "figures": 1, "missing": ["2022"], "verdict": "figures_missing"}
+{"id": "jp-moe-pamph-kaumae-kaattekara-2015", "part": "gap-eastasia-senior", "status": 200, "text_chars": 10512, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "jp-moe-pamph-sutezu-fuyasazu-2013", "part": "gap-eastasia-senior", "status": 200, "text_chars": 12345, "figures": 4, "missing": ["2013"], "verdict": "figures_partial"}
+{"id": "jp-fukushima-pet-end-of-life-preparation", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3847, "figures": 3, "missing": ["03", "04"], "verdict": "figures_partial"}
+{"id": "jp-moe-council-roken-home-material-3", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3739, "figures": 5, "missing": ["315000", "36", "15", "378000"], "verdict": "figures_partial"}
+{"id": "jp-mhlw-1977-animal-cemetery-not-waste-reply", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2889, "figures": 6, "missing": ["1977", "08", "30", "800"], "verdict": "figures_partial"}
+{"id": "jp-kobe-pet-cremation-business-guideline-2026", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3043, "figures": 3, "missing": ["09", "01"], "verdict": "figures_partial"}
+{"id": "jp-nval-qa-rabies-vaccine-and-filaria-preventives", "part": "gap-eastasia-senior", "status": 200, "text_chars": 1456, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-vaccination-guidelines-2015-ja", "part": "gap-eastasia-senior", "status": 200, "text_chars": 201930, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "jp-utokyo-vmc-neurology", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2287, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "jp-utokyo-vmc-cardiology", "part": "gap-eastasia-senior", "status": 200, "text_chars": 1703, "verdict": "no_figures"}
+{"id": "jp-utokyo-vmc-dental", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2285, "verdict": "no_figures"}
+{"id": "jp-utokyo-vmc-anesthesia-intensive-care", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3191, "verdict": "no_figures"}
+{"id": "jp-utokyo-vmc-nephrology-urology", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2440, "verdict": "no_figures"}
+{"id": "jp-hokudai-huvth-info-sheet-7-liver-tumor", "part": "gap-eastasia-senior", "status": 200, "text_chars": 9121, "figures": 7, "missing": ["80"], "verdict": "figures_partial"}
+{"id": "jp-hokudai-huvth-info-sheet-4-bladder-tumor", "part": "gap-eastasia-senior", "status": 200, "text_chars": 5995, "verdict": "no_figures"}
+{"id": "jp-hokudai-vet-internal-medicine-owners", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3274, "verdict": "no_figures"}
+{"id": "hk-lcq22-pet-hospice-services-2023", "part": "gap-eastasia-senior", "status": 200, "text_chars": 6847, "figures": 9, "missing": [], "verdict": "figures_found"}
+{"id": "hk-lcq8-animal-hospice-services-2026", "part": "gap-eastasia-senior", "status": 200, "text_chars": 6794, "figures": 4, "missing": ["04"], "verdict": "figures_partial"}
+{"id": "hk-lcq22-pet-cremation-services-2026", "part": "gap-eastasia-senior", "status": 200, "text_chars": 5304, "figures": 4, "missing": ["05"], "verdict": "figures_partial"}
+{"id": "hk-lcq13-pet-cremation-services-2013", "part": "gap-eastasia-senior", "status": 200, "text_chars": 11034, "figures": 10, "missing": ["05"], "verdict": "figures_partial"}
+{"id": "hk-cityu-vsh-caring-for-senior-pet-2016", "part": "gap-eastasia-senior", "status": 200, "text_chars": 19978, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "hk-hkva-antimicrobial-guidelines-v1", "part": "gap-eastasia-senior", "status": 200, "text_chars": 78584, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "tw-moa-pet-memorial-service-contract-template", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3570, "figures": 1, "missing": ["10000"], "verdict": "figures_missing"}
+{"id": "tw-moa-mammal-pet-care-guide-113", "part": "gap-eastasia-senior", "status": 0, "verdict": "no_saved_page"}
+{"id": "jp-jvma-clinic-fee-survey-2015", "part": "gap-eastasia-senior", "status": 200, "text_chars": 472060, "figures": 3, "missing": ["2015"], "verdict": "figures_partial"}
+{"id": "jp-jvma-clinic-fee-survey-2021", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3286095, "figures": 5, "missing": ["2021"], "verdict": "figures_partial"}
+{"id": "jp-jvma-clinic-fee-survey-2023", "part": "gap-eastasia-senior", "status": 200, "text_chars": 485314, "figures": 2, "missing": ["2023"], "verdict": "figures_partial"}
+{"id": "jp-hokudai-huvth-info-sheet-3-mammary-tumor", "part": "gap-eastasia-senior", "status": 200, "text_chars": 7772, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "kr-snu-vmth-obstetrics-neutering", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2892, "verdict": "no_figures"}
+{"id": "cn-njau-teaching-hospital-pet-care-nails-ears-bath", "part": "gap-eastasia-senior", "status": 200, "text_chars": 1009, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "jp-moe-trader-regulation-roken-home", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3626, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "jp-moe-council-pet-cremation-burial-business-material-1", "part": "gap-eastasia-senior", "status": 200, "text_chars": 15369, "verdict": "no_figures"}
+{"id": "jp-kyoto-pet-cemetery-disputes-material-2", "part": "gap-eastasia-senior", "status": 200, "text_chars": 1361, "figures": 3, "missing": ["2009", "100", "2010"], "verdict": "figures_missing"}
+{"id": "kr-mafra-animal-protection-act-rules-amendment-notice-2026", "part": "gap-eastasia-senior", "status": 200, "text_chars": 3566, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "jp-petfood-kyokai-2024-survey-main-indicators", "part": "gap-eastasia-senior", "status": 200, "text_chars": 158960, "figures": 19, "missing": ["6796", "8714"], "verdict": "figures_partial"}
+{"id": "jp-petfood-kyokai-2024-survey-dog-keeping-spending", "part": "gap-eastasia-senior", "status": 200, "text_chars": 51462, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "jp-nihon-univ-anmec-dog-dementia-drug-trial", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2071, "figures": 3, "missing": ["1.5"], "verdict": "figures_partial"}
+{"id": "jp-nihon-univ-anmec-behavior-service", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2491, "verdict": "no_figures"}
+{"id": "kr-nias-general-health-vaccination-deworming", "part": "gap-eastasia-senior", "status": 200, "text_chars": 1728, "verdict": "no_figures"}
+{"id": "kr-nias-pet-food-buying-tips", "part": "gap-eastasia-senior", "status": 200, "text_chars": 1771, "verdict": "no_figures"}
+{"id": "kr-kvma-tick-borne-disease-prevention-statement-2020", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2347, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "jp-poison-center-dog-poisoning-prevention-leaflet-2015", "part": "gap-eastasia-senior", "status": 200, "text_chars": 2430, "figures": 6, "missing": ["90"], "verdict": "figures_partial"}
+{"id": "jp-poison-center-annual-report-2025", "part": "gap-eastasia-senior", "status": 200, "text_chars": 7279, "figures": 13, "missing": ["24517"], "verdict": "figures_partial"}
+{"id": "jp-akita-pet-cemetery-ordinance-2015", "part": "gap-eastasia-senior", "status": 200, "text_chars": 12343, "figures": 4, "missing": ["2015", "07", "03"], "verdict": "figures_partial"}
+{"id": "jp-kawasaki-pet-cemetery-guidance-2011", "part": "gap-eastasia-senior", "status": 200, "text_chars": 7220, "figures": 4, "missing": ["2011", "05", "31", "110"], "verdict": "figures_missing"}
+{"id": "jp-ashiya-pet-cremation-facility-guidance", "part": "gap-eastasia-senior", "status": 200, "text_chars": 7820, "figures": 1, "missing": ["200"], "verdict": "figures_missing"}
+{"id": "mx-dof-nom-033-sag-zoo-2014", "part": "gap-latam", "status": 200, "text_chars": 119404, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "mx-nom-011-ssa2-2011-rabia", "part": "gap-latam", "status": 200, "text_chars": 60915, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "mx-unam-fmvz-guia-animales-compania", "part": "gap-latam", "status": 200, "text_chars": 160385, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "mx-sre-requisitos-importacion-mascotas-2026", "part": "gap-latam", "status": 200, "text_chars": 4432, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "mx-profeco-estudio-calidad-croquetas-perros", "part": "gap-latam", "status": 200, "text_chars": 138839, "figures": 12, "missing": [], "verdict": "figures_found"}
+{"id": "ar-caba-eah-2018-tenencia-perros-gatos", "part": "gap-latam", "status": 200, "text_chars": 149278, "figures": 8, "missing": ["20.1", "22.4", "5.4"], "verdict": "figures_partial"}
+{"id": "ar-caba-eah-2022-tenencia-perros-gatos", "part": "gap-latam", "status": 200, "text_chars": 130605, "figures": 13, "missing": ["53.2", "35.3", "33.9", "22.9", "7.8", "63.7", "56.5", "47.7"], "verdict": "figures_partial"}
+{"id": "ar-mendoza-manual-programa-provincial-rabia", "part": "gap-latam", "status": 200, "text_chars": 28853, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ar-msal-leishmaniasis-visceral-guia-equipo-salud", "part": "gap-latam", "status": 200, "text_chars": 80033, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "br-sp-cartilha-como-cuidar-caes-gatos", "part": "gap-latam", "status": 200, "text_chars": 21641, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "br-sp-lei-13131-2001-caes-gatos", "part": "gap-latam", "status": 200, "text_chars": 27653, "figures": 2, "missing": ["20.00"], "verdict": "figures_partial"}
+{"id": "br-pbh-cartilha-guardiao-responsavel", "part": "gap-latam", "status": 200, "text_chars": 35396, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "br-sp-vacinacao-contra-raiva-caes-gatos", "part": "gap-latam", "status": 200, "text_chars": 7347, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "br-unb-manual-vacinacao-caes-gatos-raiva", "part": "gap-latam", "status": 200, "text_chars": 48372, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "br-mapa-cvi-mercosul-cao-gato", "part": "gap-latam", "status": 200, "text_chars": 11776, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "br-mapa-manual-cidadao-ecvi-eua-cao-gato", "part": "gap-latam", "status": 200, "text_chars": 56400, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "br-unifal-cuidados-paliativos-veterinarios", "part": "gap-latam", "status": 200, "text_chars": 37812, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "cl-chileatiende-ley-cholito-tenencia-responsable", "part": "gap-latam", "status": 200, "text_chars": 8786, "figures": 4, "missing": ["21020"], "verdict": "figures_partial"}
+{"id": "cl-bcn-res-sag-6508-2021-internacion-perros-gatos-hurones", "part": "gap-latam", "status": 401, "verdict": "no_saved_page"}
+{"id": "cl-sag-res-limites-contaminantes-alimentos-perros-gatos", "part": "gap-latam", "status": 200, "text_chars": 23746, "figures": 3, "missing": ["0.02", "0.01"], "verdict": "figures_partial"}
+{"id": "cl-sag-res-alimentos-artesanales-tratamiento-termico-mascotas", "part": "gap-latam", "status": 200, "text_chars": 10409, "verdict": "no_figures"}
+{"id": "co-funcion-publica-ley-746-2002-perros-peligrosos", "part": "gap-latam", "status": 200, "text_chars": 19132, "verdict": "no_figures"}
+{"id": "co-bogota-registro-perros-manejo-especial", "part": "gap-latam", "status": 200, "text_chars": 8793, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "co-minsalud-orientaciones-pic-vacunacion-antirrabica", "part": "gap-latam", "status": 200, "text_chars": 35854, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "co-minsalud-circular-externa-0064-2014-rabia", "part": "gap-latam", "status": 200, "text_chars": 12547, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "cr-decreto-31626-s-reproduccion-tenencia-animales-compania", "part": "gap-latam", "status": 200, "text_chars": 31917, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "ec-agrocalidad-certificado-zoosanitario-exportacion-mascotas", "part": "gap-latam", "status": 200, "text_chars": 9794, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ec-agrocalidad-permiso-zoosanitario-importacion-mascotas", "part": "gap-latam", "status": 200, "text_chars": 7192, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "pe-senasa-ingreso-mascotas-perros-gatos", "part": "gap-latam", "status": 200, "text_chars": 843, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "pe-senasa-salida-mascotas-extranjero", "part": "gap-latam", "status": 200, "text_chars": 976, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "pr-faolex-ley-154-2008-bienestar-proteccion-animales", "part": "gap-latam", "status": 200, "text_chars": 43742, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "do-senado-ley-248-12-proteccion-animal-tenencia-responsable", "part": "gap-latam", "status": 200, "text_chars": 41605, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "ni-minsa-normativa-215-vigilancia-prevencion-rabia", "part": "gap-latam", "status": 200, "text_chars": 85293, "figures": 9, "missing": [], "verdict": "figures_found"}
+{"id": "gt-maga-visar-requisitos-ingreso-egreso-mascotas", "part": "gap-latam", "status": 200, "text_chars": 8600, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "bo-faolex-decreto-supremo-4341-reglamento-ley-700", "part": "gap-latam", "status": 200, "text_chars": 13248, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "cu-faolex-decreto-ley-31-bienestar-animal", "part": "gap-latam", "status": 200, "text_chars": 57199, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "py-bacn-ley-4840-proteccion-bienestar-animal", "part": "gap-latam", "status": 200, "text_chars": 37817, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "sv-faolex-decreto-276-ley-especial-proteccion-bienestar-animal", "part": "gap-latam", "status": 200, "text_chars": 83627, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "uy-msp-guia-leishmaniasis-visceral-2016", "part": "gap-latam", "status": 200, "text_chars": 107083, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "uy-msp-mgap-collares-deltametrina-bella-union-2024", "part": "gap-latam", "status": 200, "text_chars": 20842, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "uy-impo-decreto-57-2023-control-reproductivo", "part": "gap-latam", "status": 200, "text_chars": 8746, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "uy-mgap-resolucion-273-018-microchip-perros", "part": "gap-latam", "status": 200, "text_chars": 10493, "figures": 5, "missing": ["11784"], "verdict": "figures_partial"}
+{"id": "ky-doa-local-pet-travel-guidelines-2019", "part": "gap-latam", "status": 200, "text_chars": 35224, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "pe-colavac-guias-vacunacion-perros-gatos-peru", "part": "gap-latam", "status": 200, "text_chars": 874, "verdict": "no_figures"}
+{"id": "br-sp-instituto-pasteur-informe-vacinacao-antirrabica-caes-gatos", "part": "gap-latam", "status": 0, "verdict": "no_saved_page"}
+{"id": "br-ms-portaria-interministerial-1426-2008-leishmaniose-canina", "part": "gap-latam", "status": 403, "verdict": "no_saved_page"}
+{"id": "ar-msal-resolucion-1144-2018-guia-rabia", "part": "gap-latam", "status": 0, "verdict": "no_saved_page"}
+{"id": "ar-senasa-alimentos-animales-resolucion-1415-2024", "part": "gap-latam", "status": 502, "verdict": "no_saved_page"}
+{"id": "lu-guichet-identifier-declarer-chien", "part": "gap-sasia-balkans", "status": 200, "text_chars": 16603, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "lu-memorial-a62-2008-loi-chiens", "part": "gap-sasia-balkans", "status": 200, "text_chars": 55977, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "lu-agriculture-demande-chiens-dangereux", "part": "gap-sasia-balkans", "status": 200, "text_chars": 3636, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "be-wal-wallex-arrete-2024-identification-chiens", "part": "gap-sasia-balkans", "status": 200, "text_chars": 38577, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "be-wal-code-bea", "part": "gap-sasia-balkans", "status": 200, "text_chars": 175997, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "be-wal-faq-permis-detention", "part": "gap-sasia-balkans", "status": 200, "text_chars": 6720, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "be-wal-identifier-chien-chat", "part": "gap-sasia-balkans", "status": 200, "text_chars": 4208, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "be-bru-infofiche-chien-fr", "part": "gap-sasia-balkans", "status": 200, "text_chars": 58031, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "be-bru-fold-chien-id", "part": "gap-sasia-balkans", "status": 200, "text_chars": 3020, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "mk-faolex-mac150864", "part": "gap-sasia-balkans", "status": 200, "text_chars": 5805, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "mk-sobranie-dog-owners-liability", "part": "gap-sasia-balkans", "status": 0, "verdict": "no_saved_page"}
+{"id": "me-bar-odluka-kucni-ljubimci", "part": "gap-sasia-balkans", "status": 0, "verdict": "no_saved_page"}
+{"id": "me-bar-plan-kontrola-populacije-pasa", "part": "gap-sasia-balkans", "status": 200, "text_chars": 83288, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "me-faolex-mne168305", "part": "gap-sasia-balkans", "status": 200, "text_chars": 213580, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "xk-auv-brochure-regjistrimi", "part": "gap-sasia-balkans", "status": 200, "text_chars": 9501, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "xk-auv-annual-report-2024", "part": "gap-sasia-balkans", "status": 200, "text_chars": 187514, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "ba-faolex-bih148359", "part": "gap-sasia-balkans", "status": 200, "text_chars": 47308, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "tr-kuduz-yonetmeligi", "part": "gap-sasia-balkans", "status": 200, "text_chars": 39659, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "vn-haiphong-huong-dan-benh-dai-2025", "part": "gap-sasia-balkans", "status": 200, "text_chars": 27303, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "id-permentan-39-2023-zoonosis-prioritas", "part": "gap-sasia-balkans", "status": 200, "text_chars": 168485, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "rs-faolex-srb126933", "part": "gap-sasia-balkans", "status": 200, "text_chars": 10486, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "rs-faolex-srb127666", "part": "gap-sasia-balkans", "status": 200, "text_chars": 12070, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "me-faolex-mne168609", "part": "gap-sasia-balkans", "status": 200, "text_chars": 10644, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "hr-nn-2010-72-pravilnik-oznacavanje-pasa", "part": "gap-sasia-balkans", "status": 200, "text_chars": 9446, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "hr-nn-2008-117-pravilnik-opasni-psi", "part": "gap-sasia-balkans", "status": 200, "text_chars": 12850, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "hr-nn-2019-99-pravilnik-skloniste", "part": "gap-sasia-balkans", "status": 200, "text_chars": 46450, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "bd-bdlaws-animal-welfare-act-2019", "part": "gap-sasia-balkans", "status": 200, "text_chars": 109434, "figures": 7, "missing": ["2019", "10", "1920", "24", "10000", "50000", "11"], "verdict": "figures_missing"}
+{"id": "mm-woah-nap-rabies", "part": "gap-sasia-balkans", "status": 200, "text_chars": 52957, "figures": 9, "missing": [], "verdict": "figures_found"}
+{"id": "mm-woah-country-update-2025", "part": "gap-sasia-balkans", "status": 200, "text_chars": 5682, "figures": 13, "missing": [], "verdict": "figures_found"}
+{"id": "kh-woah-nsp-presentation", "part": "gap-sasia-balkans", "status": 200, "text_chars": 5324, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "bt-woah-rabies-plan", "part": "gap-sasia-balkans", "status": 200, "text_chars": 209834, "figures": 2, "missing": ["122"], "verdict": "figures_partial"}
+{"id": "pk-uvas-rabies-report", "part": "gap-sasia-balkans", "status": 0, "verdict": "no_saved_page"}
+{"id": "lk-srilankalaw-rabies-ordinance", "part": "gap-sasia-balkans", "status": 200, "text_chars": 17204, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ee-faolex-est206080", "part": "gap-sasia-balkans", "status": 200, "text_chars": 20894, "figures": 6, "missing": ["3.5"], "verdict": "figures_partial"}
+{"id": "lt-e-seimas-d1-222-2024-gyvunu-augintiniu-zenklinimas", "part": "gap-sasia-balkans", "status": 200, "text_chars": 22726, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "ro-oradea-regulament-detinere-caini", "part": "gap-sasia-balkans", "status": 200, "text_chars": 50816, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ro-faolex-rom205193", "part": "gap-sasia-balkans", "status": 200, "text_chars": 29639, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "sk-velkeorviste-prirucka-psov", "part": "gap-sasia-balkans", "status": 200, "text_chars": 67747, "figures": 3, "missing": ["37.5"], "verdict": "figures_partial"}
+{"id": "sk-tuzvo-veterinarna-starostlivost", "part": "gap-sasia-balkans", "status": 200, "text_chars": 17178, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "lv-likumi-353113-patversmes", "part": "gap-sasia-balkans", "status": 200, "text_chars": 29001, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "lv-likumi-353801", "part": "gap-sasia-balkans", "status": 200, "text_chars": 9154, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "ua-research-rada-34197", "part": "gap-sasia-balkans", "status": 200, "text_chars": 61151, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "ua-research-rada-34387", "part": "gap-sasia-balkans", "status": 200, "text_chars": 69922, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "np-faolex-nep40217", "part": "gap-sasia-balkans", "status": 200, "text_chars": 25299, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "be-bru-prime-education-canine-2024", "part": "gap-sasia-balkans", "status": 200, "text_chars": 5141, "figures": 1, "missing": ["50.00"], "verdict": "figures_missing"}
+{"id": "be-bru-prime-vaccination-chats-chiens", "part": "gap-sasia-balkans", "status": 200, "text_chars": 5638, "figures": 3, "missing": ["50.00", "60.00"], "verdict": "figures_partial"}
+{"id": "be-sjtn-chien-bien-etre-flyer", "part": "gap-sasia-balkans", "status": 200, "text_chars": 11240, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "ph-lawyerly-irr-ra9482", "part": "gap-sasia-balkans", "status": 200, "text_chars": 41538, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "si-pisrs-zzziv-consolidated", "part": "gap-sasia-balkans", "status": 200, "text_chars": 133832, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "hr-nn-2022-76-pravilnik-uzgoj-kucnih-ljubimaca", "part": "gap-sasia-balkans", "status": 200, "text_chars": 40161, "figures": 8, "missing": ["1.8"], "verdict": "figures_partial"}
+{"id": "al-faolex-alb211606", "part": "gap-sasia-balkans", "status": 200, "text_chars": 10620, "verdict": "no_figures"}
+{"id": "tr-turmob-resmigazete-32620-7527", "part": "gap-sasia-balkans", "status": 200, "text_chars": 9453, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "vn-laichau-ke-hoach-benh-dai", "part": "gap-sasia-balkans", "status": 200, "text_chars": 29898, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "be-bru-media-16008", "part": "gap-sasia-balkans", "status": 200, "text_chars": 144793, "figures": 9, "missing": [], "verdict": "figures_found"}
+{"id": "be-bru-gids-infractions", "part": "gap-sasia-balkans", "status": 200, "text_chars": 148631, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "lv-likumi-333571", "part": "gap-sasia-balkans", "status": 200, "text_chars": 19373, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "bg-zakon-zashita-zhivotnite-vt", "part": "gap-sasia-balkans", "status": 200, "text_chars": 50860, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "id-perda-dharmasraya-15-2018-rabies", "part": "gap-sasia-balkans", "status": 200, "text_chars": 40045, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-vaccination-guidelines-2024", "part": "intl-us-ca", "status": 200, "text_chars": 285163, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-vaccination-table-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 13901, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-vaccination-guidelines-page", "part": "intl-us-ca", "status": 200, "text_chars": 6483, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-body-condition-score-dog", "part": "intl-us-ca", "status": 200, "text_chars": 4022, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-muscle-condition-score-dog", "part": "intl-us-ca", "status": 200, "text_chars": 1227, "verdict": "no_figures"}
+{"id": "int-wsava-calorie-needs-adult-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 3945, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-global-nutrition-toolkit", "part": "intl-us-ca", "status": 200, "text_chars": 14126, "verdict": "no_figures"}
+{"id": "int-wsava-diet-history-form", "part": "intl-us-ca", "status": 200, "text_chars": 3087, "verdict": "no_figures"}
+{"id": "int-wsava-pain-guidelines", "part": "intl-us-ca", "status": 200, "text_chars": 5880, "verdict": "no_figures"}
+{"id": "int-wsava-pain-protocol-degenerative-joint-disease", "part": "intl-us-ca", "status": 200, "text_chars": 3937, "verdict": "no_figures"}
+{"id": "int-wsava-pain-protocol-pediatric", "part": "intl-us-ca", "status": 200, "text_chars": 6974, "verdict": "no_figures"}
+{"id": "int-wsava-pain-protocol-castration-ovh-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 5219, "verdict": "no_figures"}
+{"id": "int-wsava-dental-guidelines", "part": "intl-us-ca", "status": 200, "text_chars": 7187, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-toothbrushing-toolkit", "part": "intl-us-ca", "status": 200, "text_chars": 6979, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-reproduction-control-guidelines-2024", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "int-wsava-hereditary-disease-position-paper", "part": "intl-us-ca", "status": 200, "text_chars": 3963, "verdict": "no_figures"}
+{"id": "int-wsava-animal-welfare-guidelines-2018", "part": "intl-us-ca", "status": 200, "text_chars": 228055, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-wsava-microchip-identification-guidelines", "part": "intl-us-ca", "status": 200, "text_chars": 20667, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-iris-staging-system", "part": "intl-us-ca", "status": 200, "text_chars": 18086, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-woah-terrestrial-code-7-7-dog-population-management", "part": "intl-us-ca", "status": 200, "text_chars": 49146, "verdict": "no_figures"}
+{"id": "int-woah-terrestrial-code-8-14-rabies", "part": "intl-us-ca", "status": 200, "text_chars": 16539, "verdict": "no_figures"}
+{"id": "int-who-rabies-fact-sheet", "part": "intl-us-ca", "status": 200, "text_chars": 16466, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "int-iris-dog-treatment-recommendations", "part": "intl-us-ca", "status": 200, "text_chars": 84621, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-iris-aki-grading", "part": "intl-us-ca", "status": 200, "text_chars": 31925, "verdict": "no_figures"}
+{"id": "us-acvim-mmvd-consensus-2019", "part": "intl-us-ca", "status": 200, "text_chars": 89244, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-acvim-systemic-hypertension-2018", "part": "intl-us-ca", "status": 200, "text_chars": 133411, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-acvim-pulmonary-hypertension-2020", "part": "intl-us-ca", "status": 200, "text_chars": 148614, "verdict": "no_figures"}
+{"id": "us-acvim-gi-protectants", "part": "intl-us-ca", "status": 200, "text_chars": 126371, "verdict": "no_figures"}
+{"id": "us-acvim-leptospirosis-2023", "part": "intl-us-ca", "status": 200, "text_chars": 109997, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-acvim-lyme-borreliosis-2018", "part": "intl-us-ca", "status": 200, "text_chars": 105219, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-acvim-status-epilepticus-2024", "part": "intl-us-ca", "status": 200, "text_chars": 122812, "verdict": "no_figures"}
+{"id": "us-acvim-urinary-incontinence-2024", "part": "intl-us-ca", "status": 200, "text_chars": 124568, "verdict": "no_figures"}
+{"id": "us-acvim-chronic-hepatitis-dogs-2019", "part": "intl-us-ca", "status": 200, "text_chars": 177713, "verdict": "no_figures"}
+{"id": "us-aaha-canine-life-stage-2019", "part": "intl-us-ca", "status": 200, "text_chars": 159411, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-senior-care-2023", "part": "intl-us-ca", "status": 200, "text_chars": 132221, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-senior-care-321-sheet", "part": "intl-us-ca", "status": 200, "text_chars": 6092, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-canine-vaccination-2022", "part": "intl-us-ca", "status": 200, "text_chars": 121711, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-nutrition-weight-management-2021", "part": "intl-us-ca", "status": 200, "text_chars": 122690, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-nutrition-energy-calculation-box", "part": "intl-us-ca", "status": 200, "text_chars": 3755, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-pain-management-2022", "part": "intl-us-ca", "status": 200, "text_chars": 150357, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-pain-management-toolkit", "part": "intl-us-ca", "status": 200, "text_chars": 22575, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-dental-care-2019", "part": "intl-us-ca", "status": 200, "text_chars": 129685, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-iaahpc-end-of-life-care-2016", "part": "intl-us-ca", "status": 200, "text_chars": 101187, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-behavior-management-2015", "part": "intl-us-ca", "status": 200, "text_chars": 117903, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-anesthesia-monitoring-2020", "part": "intl-us-ca", "status": 200, "text_chars": 117146, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-anesthesia-fasting-table", "part": "intl-us-ca", "status": 200, "text_chars": 6903, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "us-aaha-avma-canine-preventive-healthcare-2011", "part": "intl-us-ca", "status": 200, "text_chars": 4498, "verdict": "no_figures"}
+{"id": "us-avsab-puppy-socialization", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-avsab-humane-dog-training-2021", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-avsab-dominance-theory", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-avsab-positive-veterinary-care", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-avsab-breed-specific-legislation", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-avsab-how-to-choose-a-trainer", "part": "intl-us-ca", "status": 200, "text_chars": 3653, "verdict": "no_figures"}
+{"id": "us-avsab-position-statements-page", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-ahs-canine-heartworm-guidelines-2024", "part": "intl-us-ca", "status": 200, "text_chars": 210405, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-ahs-canine-heartworm-highlights-2024", "part": "intl-us-ca", "status": 200, "text_chars": 23262, "verdict": "no_figures"}
+{"id": "us-ahs-resistance-statement-2020", "part": "intl-us-ca", "status": 200, "text_chars": 10661, "verdict": "no_figures"}
+{"id": "us-ahs-incidence-maps", "part": "intl-us-ca", "status": 200, "text_chars": 4787, "figures": 9, "missing": [], "verdict": "figures_found"}
+{"id": "us-ahs-heartworm-prevention-for-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 5031, "verdict": "no_figures"}
+{"id": "us-fda-canine-dcm-investigation", "part": "intl-us-ca", "status": 200, "text_chars": 22244, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-fda-animal-vet-recalls-withdrawals", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-cfr-42-71-51-dogs-and-cats", "part": "intl-us-ca", "status": 200, "text_chars": 77881, "verdict": "no_figures"}
+{"id": "us-aphis-pet-dog-import", "part": "intl-us-ca", "status": 200, "text_chars": 10180, "verdict": "no_figures"}
+{"id": "us-aphis-pet-dog-import-faq", "part": "intl-us-ca", "status": 200, "text_chars": 10543, "verdict": "no_figures"}
+{"id": "us-aphis-pet-travel-state-to-state", "part": "intl-us-ca", "status": 200, "text_chars": 6700, "verdict": "no_figures"}
+{"id": "us-aphis-pets-on-planes", "part": "intl-us-ca", "status": 200, "text_chars": 6446, "verdict": "no_figures"}
+{"id": "us-aspca-dog-plant-list", "part": "intl-us-ca", "status": 200, "text_chars": 110457, "figures": 1, "missing": ["985"], "verdict": "figures_missing"}
+{"id": "us-aspca-people-foods-to-avoid", "part": "intl-us-ca", "status": 200, "text_chars": 7128, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-pet-poison-helpline-poison-list", "part": "intl-us-ca", "status": 200, "text_chars": 11421, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-dogagingproject-home", "part": "intl-us-ca", "status": 200, "text_chars": 12018, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-dogagingproject-data-access", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-ofa-chic-program", "part": "intl-us-ca", "status": 200, "text_chars": 9487, "verdict": "no_figures"}
+{"id": "us-ofa-hip-dysplasia", "part": "intl-us-ca", "status": 200, "text_chars": 14255, "verdict": "no_figures"}
+{"id": "us-ofa-diseases-by-breed", "part": "intl-us-ca", "status": 200, "text_chars": 4432, "verdict": "no_figures"}
+{"id": "us-apop-survey-data", "part": "intl-us-ca", "status": 200, "text_chars": 8059, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "us-apop-body-condition-charts", "part": "intl-us-ca", "status": 200, "text_chars": 5473, "verdict": "no_figures"}
+{"id": "us-apop-calorie-calculators", "part": "intl-us-ca", "status": 200, "text_chars": 9822, "verdict": "no_figures"}
+{"id": "us-naphia-state-of-the-industry", "part": "intl-us-ca", "status": 200, "text_chars": 2674, "figures": 5, "missing": ["8.5"], "verdict": "figures_partial"}
+{"id": "us-appa-industry-trends-stats", "part": "intl-us-ca", "status": 200, "text_chars": 3058, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "us-cornell-riney-health-topics-index", "part": "intl-us-ca", "status": 200, "text_chars": 3840, "verdict": "no_figures"}
+{"id": "us-cornell-obesity-weight-loss-dogs", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-cornell-recognizing-pain-dogs", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-cornell-osteoarthritis-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 6906, "verdict": "no_figures"}
+{"id": "us-cornell-canine-hip-dysplasia", "part": "intl-us-ca", "status": 200, "text_chars": 8539, "verdict": "no_figures"}
+{"id": "us-cornell-raw-foods-dogs", "part": "intl-us-ca", "status": 200, "verdict": "no_saved_page"}
+{"id": "us-cornell-anxious-behavior-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 9663, "verdict": "no_figures"}
+{"id": "us-cornell-canine-respiratory-disease-outbreaks", "part": "intl-us-ca", "status": 200, "text_chars": 19632, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "us-osu-indoor-pet-initiative", "part": "intl-us-ca", "status": 200, "text_chars": 3910, "verdict": "no_figures"}
+{"id": "ca-cvma-humane-training-of-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 21296, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-responsible-breeding", "part": "intl-us-ca", "status": 200, "text_chars": 25871, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-spaying-neutering", "part": "intl-us-ca", "status": 200, "text_chars": 22430, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-dangerous-dogs-legislation", "part": "intl-us-ca", "status": 200, "text_chars": 21575, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-importation-of-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 17911, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-vaccination-of-animals", "part": "intl-us-ca", "status": 200, "text_chars": 15036, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-euthanasia", "part": "intl-us-ca", "status": 200, "text_chars": 15408, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-microchip-identification", "part": "intl-us-ca", "status": 200, "text_chars": 13912, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-pain-management", "part": "intl-us-ca", "status": 200, "text_chars": 20955, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-raw-meat-based-pet-food", "part": "intl-us-ca", "status": 200, "text_chars": 16141, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-fireworks", "part": "intl-us-ca", "status": 200, "text_chars": 18305, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-transport-of-dogs-and-cats", "part": "intl-us-ca", "status": 200, "text_chars": 22937, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-veterinary-dentistry", "part": "intl-us-ca", "status": 200, "text_chars": 20804, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-cutting-healthy-teeth-in-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 13891, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-devocalization-of-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 13420, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-cosmetic-procedures", "part": "intl-us-ca", "status": 200, "text_chars": 15991, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-access-to-veterinary-care", "part": "intl-us-ca", "status": 200, "text_chars": 38971, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-integrative-veterinary-medicine", "part": "intl-us-ca", "status": 200, "text_chars": 23022, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-service-animals", "part": "intl-us-ca", "status": 200, "text_chars": 26097, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cvma-position-statements-index", "part": "intl-us-ca", "status": 200, "text_chars": 12213, "figures": 1, "missing": ["60"], "verdict": "figures_missing"}
+{"id": "ca-cpep-guidelines-booklet-2019", "part": "intl-us-ca", "status": 200, "text_chars": 233373, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cpep-guidelines-web", "part": "intl-us-ca", "status": 200, "text_chars": 17002, "verdict": "no_figures"}
+{"id": "ca-cfia-bringing-animals-to-canada-pets", "part": "intl-us-ca", "status": 200, "text_chars": 4939, "verdict": "no_figures"}
+{"id": "ca-cfia-commercial-dogs-under-8-months", "part": "intl-us-ca", "status": 200, "text_chars": 2543, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ca-cfia-ask-questions-before-getting-a-dog", "part": "intl-us-ca", "status": 200, "text_chars": 11399, "verdict": "no_figures"}
+{"id": "ca-qc-animal-welfare-and-safety-act-b-3-1", "part": "intl-us-ca", "status": 200, "text_chars": 51003, "verdict": "no_figures"}
+{"id": "ca-qc-regulation-welfare-safety-companion-animals-b-3-1-r-0-1", "part": "intl-us-ca", "status": 200, "text_chars": 39843, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "ca-ab-animal-protection-act", "part": "intl-us-ca", "status": 200, "text_chars": 25674, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ca-bc-prevention-of-cruelty-to-animals-act", "part": "intl-us-ca", "status": 200, "text_chars": 40292, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-iscaid-canine-pyoderma-2025", "part": "intl-us-ca", "status": 200, "text_chars": 245712, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-icada-canine-atopic-dermatitis-2026", "part": "intl-us-ca", "status": 200, "text_chars": 169881, "verdict": "no_figures"}
+{"id": "int-icada-canine-atopic-dermatitis-2015", "part": "intl-us-ca", "status": 200, "text_chars": 81175, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "int-ivetf-canine-epilepsy-diagnosis-2015", "part": "intl-us-ca", "status": 200, "text_chars": 62800, "verdict": "no_figures"}
+{"id": "int-ivetf-canine-epilepsy-treatment-2015", "part": "intl-us-ca", "status": 200, "text_chars": 103782, "verdict": "no_figures"}
+{"id": "us-merck-vet-manual-dog-owners", "part": "intl-us-ca", "status": 200, "text_chars": 28145, "verdict": "no_figures"}
+{"id": "us-merck-vet-manual-puppy-care", "part": "intl-us-ca", "status": 200, "text_chars": 4392, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-merck-vet-manual-routine-health-care-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 6719, "verdict": "no_figures"}
+{"id": "us-merck-vet-manual-providing-home-dog", "part": "intl-us-ca", "status": 200, "text_chars": 5839, "verdict": "no_figures"}
+{"id": "us-merck-vet-manual-behavior-problems-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 13930, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-banfield-state-of-pet-health", "part": "intl-us-ca", "status": 200, "text_chars": 14464, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-banfield-soph-2019-osteoarthritis", "part": "intl-us-ca", "status": 200, "text_chars": 4890, "figures": 5, "missing": ["52", "41"], "verdict": "figures_partial"}
+{"id": "us-banfield-soph-2016", "part": "intl-us-ca", "status": 200, "text_chars": 260112, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "int-iscaid-guidelines-index", "part": "intl-us-ca", "status": 0, "verdict": "no_saved_page"}
+{"id": "us-aaha-infection-control-2018", "part": "intl-us-ca", "status": 200, "text_chars": 158572, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-cfr-9-part-3-subpart-a-dogs-and-cats", "part": "intl-us-ca", "status": 200, "text_chars": 69495, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-tufts-nutrition-service", "part": "intl-us-ca", "status": 200, "text_chars": 5438, "verdict": "no_figures"}
+{"id": "us-tufts-petfoodology-nutrition-basics", "part": "intl-us-ca", "status": 200, "text_chars": 6097, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-lapoflove-quality-of-life-scale", "part": "intl-us-ca", "status": 200, "text_chars": 7353, "verdict": "no_figures"}
+{"id": "us-lapoflove-quality-of-life-calendar", "part": "intl-us-ca", "status": 200, "text_chars": 670, "verdict": "no_figures"}
+{"id": "int-woah-rabies-disease-page", "part": "intl-us-ca", "status": 200, "text_chars": 31414, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "int-who-expert-consultation-rabies-trs-1012", "part": "intl-us-ca", "status": 200, "text_chars": 7538, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-cdc-dog-importation", "part": "intl-us-ca", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-cdc-dog-importation-faq", "part": "intl-us-ca", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-cdc-dog-high-risk-countries", "part": "intl-us-ca", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-capc-guidelines-index", "part": "intl-us-ca", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-capc-hookworms", "part": "intl-us-ca", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-capc-ascarid", "part": "intl-us-ca", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-avma-euthanasia-guidelines-2020", "part": "intl-us-ca", "status": 403, "verdict": "no_saved_page"}
+{"id": "us-fda-xylitol-toxic-to-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 3068, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "us-fda-chocolate-and-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 7115, "verdict": "no_figures"}
+{"id": "us-fda-complete-and-balanced-pet-food", "part": "intl-us-ca", "status": 200, "text_chars": 7577, "verdict": "no_figures"}
+{"id": "us-fda-raw-pet-food-diets", "part": "intl-us-ca", "status": 200, "text_chars": 10099, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "us-fda-nsaids-for-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 8498, "verdict": "no_figures"}
+{"id": "us-fda-isoxazoline-fact-sheet", "part": "intl-us-ca", "status": 200, "text_chars": 6248, "verdict": "no_figures"}
+{"id": "us-fda-potentially-dangerous-items-for-pets", "part": "intl-us-ca", "status": 200, "text_chars": 7443, "verdict": "no_figures"}
+{"id": "us-fda-vitamin-d-toxicity-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 8604, "verdict": "no_figures"}
+{"id": "us-fda-hypothyroidism-in-dogs", "part": "intl-us-ca", "status": 200, "text_chars": 12316, "verdict": "no_figures"}
+{"id": "ca-cvma-kennel-code-of-practice-2018", "part": "intl-us-ca", "status": 200, "text_chars": 284922, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "us-fda-who-do-you-call-pet-emergency", "part": "intl-us-ca", "status": 200, "text_chars": 6298, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "kr-mafra-animal-protection-act", "part": "kr-jp", "status": 200, "text_chars": 1901, "verdict": "no_figures"}
+{"id": "kr-mafra-animal-protection-act-decree", "part": "kr-jp", "status": 200, "text_chars": 1921, "verdict": "no_figures"}
+{"id": "kr-mafra-animal-protection-act-rules", "part": "kr-jp", "status": 200, "text_chars": 1941, "verdict": "no_figures"}
+{"id": "kr-mafra-lifestage-disease-2026", "part": "kr-jp", "status": 200, "text_chars": 6948, "figures": 7, "missing": ["220000"], "verdict": "figures_partial"}
+{"id": "kr-mafra-2024-pet-rules-changes", "part": "kr-jp", "status": 200, "text_chars": 6670, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "kr-mafra-winter-pet-care-2025", "part": "kr-jp", "status": 200, "text_chars": 6562, "verdict": "no_figures"}
+{"id": "kr-rda-pet-feed-nutrition-standard-briefing", "part": "kr-jp", "status": 200, "text_chars": 9453, "figures": 6, "missing": ["3.64", "6.02"], "verdict": "figures_partial"}
+{"id": "jp-egov-animal-welfare-act", "part": "kr-jp", "status": 200, "text_chars": 10, "verdict": "thin_page"}
+{"id": "jp-egov-rabies-prevention-act", "part": "kr-jp", "status": 200, "text_chars": 10, "verdict": "thin_page"}
+{"id": "jp-egov-pet-food-safety-act", "part": "kr-jp", "status": 200, "text_chars": 10, "verdict": "thin_page"}
+{"id": "jp-egov-pet-food-ingredient-standards-ordinance", "part": "kr-jp", "status": 200, "text_chars": 10, "verdict": "thin_page"}
+{"id": "jp-moe-petfood-guideline", "part": "kr-jp", "status": 200, "text_chars": 776, "figures": 7, "missing": ["2018", "06", "2021", "05"], "verdict": "figures_partial"}
+{"id": "jp-moe-home-animal-keeping-standard", "part": "kr-jp", "status": 200, "text_chars": 7736, "figures": 1, "missing": ["2022"], "verdict": "figures_missing"}
+{"id": "jp-moe-dense-housing-dog-cat-guideline", "part": "kr-jp", "status": 200, "text_chars": 27541, "figures": 2, "missing": ["24", "2010"], "verdict": "figures_missing"}
+{"id": "jp-moe-dog-cat-keeping-standards-interpretation", "part": "kr-jp", "status": 200, "text_chars": 948, "figures": 5, "missing": ["2021", "05", "07"], "verdict": "figures_partial"}
+{"id": "jp-moe-zoonosis-guideline", "part": "kr-jp", "status": 200, "text_chars": 90221, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "jp-moe-senior-pet-and-silver-owner", "part": "kr-jp", "status": 200, "text_chars": 276, "verdict": "thin_page"}
+{"id": "jp-moe-dog-happy-life-handbook", "part": "kr-jp", "status": 200, "text_chars": 364, "verdict": "thin_page"}
+{"id": "jp-moe-human-pet-disaster-guideline", "part": "kr-jp", "status": 200, "text_chars": 1048, "figures": 4, "missing": ["3002", "30", "2018"], "verdict": "figures_partial"}
+{"id": "jp-moe-dog-cat-intake-statistics", "part": "kr-jp", "status": 200, "verdict": "no_saved_page"}
+{"id": "jp-maff-aqs-dog-cat-import", "part": "kr-jp", "status": 200, "text_chars": 2547, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "jp-mhlw-dog-registration-vaccination-stats", "part": "kr-jp", "status": 200, "text_chars": 17939, "figures": 5, "missing": ["2016"], "verdict": "figures_partial"}
+{"id": "jp-nval-veterinary-drug-database", "part": "kr-jp", "status": 200, "text_chars": 292, "verdict": "thin_page"}
+{"id": "jp-petfood-kyokai-dog-cat-ownership-survey", "part": "kr-jp", "status": 200, "text_chars": 601, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "jp-jstage-jvms", "part": "kr-jp", "status": 200, "text_chars": 3686, "figures": 6, "missing": ["14501"], "verdict": "figures_partial"}
+{"id": "jp-jstage-jvma", "part": "kr-jp", "status": 200, "text_chars": 2266, "figures": 4, "missing": ["7329"], "verdict": "figures_partial"}
+{"id": "kr-mafra-pet-ownership-survey-2025", "part": "kr-jp", "status": 200, "text_chars": 11300, "figures": 10, "missing": ["3000", "121000", "37000", "135000", "92000", "5000"], "verdict": "figures_partial"}
+{"id": "kr-qia-animal-protection-welfare-survey-2025", "part": "kr-jp", "status": 200, "text_chars": 75310, "figures": 13, "missing": ["3.676", "3.603", "1.797", "1.806"], "verdict": "figures_partial"}
+{"id": "kr-mafra-animal-protection-awareness-survey-2020", "part": "kr-jp", "status": 200, "text_chars": 5232, "figures": 6, "missing": ["5000", "6.38"], "verdict": "figures_partial"}
+{"id": "kr-kdca-rabies-prevention-management", "part": "kr-jp", "status": 200, "text_chars": 4288, "figures": 3, "missing": ["2004", "2013"], "verdict": "figures_partial"}
+{"id": "kr-moleg-easylaw-dog-registration", "part": "kr-jp", "status": 200, "text_chars": 4041, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "kr-mafra-pet-feed-labeling-2025", "part": "kr-jp", "status": 200, "text_chars": 6355, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "kr-rda-pet-feed-standard-in-notice-2026", "part": "kr-jp", "status": 200, "text_chars": 6699, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "kr-rda-beginner-dog-feeding-tips-2016", "part": "kr-jp", "status": 200, "text_chars": 5314, "verdict": "no_figures"}
+{"id": "kr-qia-dog-cat-quarantine-procedure", "part": "kr-jp", "status": 200, "text_chars": 3540, "figures": 1, "missing": ["10000"], "verdict": "figures_missing"}
+{"id": "kr-mafra-eu-rabies-titer-test-seoul-2026", "part": "kr-jp", "status": 200, "text_chars": 2244, "figures": 4, "missing": ["2023", "2025", "5000"], "verdict": "figures_partial"}
+{"id": "kr-kb-korea-pet-report-2025", "part": "kr-jp", "status": 200, "text_chars": 1550, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "kr-fsc-pet-insurance-reform-2023", "part": "kr-jp", "status": 200, "text_chars": 4888, "figures": 6, "missing": ["150000"], "verdict": "figures_partial"}
+{"id": "kr-kiri-pet-insurance-status-problems", "part": "kr-jp", "status": 200, "text_chars": 8596, "verdict": "no_figures"}
+{"id": "kr-mafra-vet-prescription-drug-list-2025", "part": "kr-jp", "status": 200, "text_chars": 1717, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "kr-mafra-vet-fee-vat-exemption-2026", "part": "kr-jp", "status": 200, "text_chars": 1067, "figures": 4, "missing": ["2026"], "verdict": "figures_partial"}
+{"id": "kr-kvma-standard-treatment-manual", "part": "kr-jp", "status": 200, "text_chars": 0, "verdict": "thin_page"}
+{"id": "jp-anicom-household-animal-white-paper", "part": "kr-jp", "status": 200, "text_chars": 15182, "figures": 6, "missing": ["30"], "verdict": "figures_partial"}
+{"id": "jp-anicom-white-paper-2025-dog-lifespan", "part": "kr-jp", "status": 200, "text_chars": 15263, "figures": 9, "missing": [], "verdict": "figures_found"}
+{"id": "jp-anicom-white-paper-2025-dog-vet-costs", "part": "kr-jp", "status": 200, "text_chars": 38823, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "jp-anicom-white-paper-2025-disease-stats", "part": "kr-jp", "status": 200, "text_chars": 39531, "verdict": "no_figures"}
+{"id": "jp-anicom-white-paper-2025-dog-breed-stats", "part": "kr-jp", "status": 200, "text_chars": 248321, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "jp-anicom-white-paper-2023-senior-disease-death", "part": "kr-jp", "status": 200, "text_chars": 7605, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "jp-anicom-white-paper-2025-owner-survey", "part": "kr-jp", "status": 200, "text_chars": 53420, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "jp-tokyo-dog-keeping-guide-2025", "part": "kr-jp", "status": 200, "text_chars": 13839, "figures": 2, "missing": ["16"], "verdict": "figures_partial"}
+{"id": "jp-tokyo-dog-registration-vaccination-stats-fy2025", "part": "kr-jp", "status": 200, "text_chars": 7995, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "jp-tokyo-dog-registration-system", "part": "kr-jp", "status": 200, "text_chars": 9902, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "jp-moe-microchip-registration-dogs-cats", "part": "kr-jp", "status": 200, "text_chars": 3101, "figures": 10, "missing": ["2022", "06", "01", "1400", "1300"], "verdict": "figures_partial"}
+{"id": "jp-mhlw-rabies-portal", "part": "kr-jp", "status": 200, "text_chars": 7207, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "jp-mhlw-rabies-qa", "part": "kr-jp", "status": 200, "text_chars": 12141, "verdict": "no_figures"}
+{"id": "jp-mhlw-dog-tag-vaccination-tag", "part": "kr-jp", "status": 200, "text_chars": 6210, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "jp-mhlw-dog-registration-vaccination-trend", "part": "kr-jp", "status": 200, "text_chars": 2870, "figures": 3, "missing": ["1960", "2010"], "verdict": "figures_partial"}
+{"id": "jp-mhlw-rabies-response-guideline-2013", "part": "kr-jp", "status": 200, "text_chars": 75382, "figures": 3, "missing": ["67"], "verdict": "figures_partial"}
+{"id": "jp-jkc-registration-statistics", "part": "kr-jp", "status": 200, "text_chars": 5407, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "jp-jkc-genetic-disease-guide", "part": "kr-jp", "status": 200, "text_chars": 4500, "verdict": "no_figures"}
+{"id": "jp-maff-aqs-pet-import-export", "part": "kr-jp", "status": 200, "text_chars": 2979, "figures": 3, "missing": ["2027"], "verdict": "figures_partial"}
+{"id": "jp-maff-aqs-dog-cat-short-stay", "part": "kr-jp", "status": 200, "text_chars": 8889, "figures": 5, "missing": ["2026", "04"], "verdict": "figures_partial"}
+{"id": "jp-jstage-pet-nutrition-society-journal", "part": "kr-jp", "status": 200, "text_chars": 1972, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "jp-moe-nurse-act-page", "part": "kr-jp", "status": 200, "text_chars": 1240, "figures": 4, "missing": ["2019", "2022", "05", "01"], "verdict": "figures_missing"}
+{"id": "jp-moe-animal-handler-management-ordinance", "part": "kr-jp", "status": 200, "text_chars": 10, "verdict": "thin_page"}
+{"id": "jp-moe-pet-heatstroke-poster", "part": "kr-jp", "status": 200, "text_chars": 876, "verdict": "no_figures"}
+{"id": "jp-utokyo-vmc-behavior-clinic", "part": "kr-jp", "status": 200, "text_chars": 2056, "verdict": "no_figures"}
+{"id": "jp-utokyo-vmc-oncology", "part": "kr-jp", "status": 200, "text_chars": 2294, "verdict": "no_figures"}
+{"id": "kr-moleg-veterinary-practice-act", "part": "kr-jp", "status": 200, "text_chars": 1894, "verdict": "no_figures"}
+{"id": "kr-moleg-feed-control-act", "part": "kr-jp", "status": 200, "text_chars": 1898, "verdict": "no_figures"}
+{"id": "kr-snu-vmth-clinical-nutrition", "part": "kr-jp", "status": 200, "text_chars": 4414, "verdict": "no_figures"}
+{"id": "kr-snu-vmth-anesthesia-owner-guide", "part": "kr-jp", "status": 200, "text_chars": 4054, "verdict": "no_figures"}
+{"id": "kr-snu-vmth-orthopedics-neurosurgery", "part": "kr-jp", "status": 200, "text_chars": 7656, "verdict": "no_figures"}
+{"id": "kr-snu-vmth-dermatology", "part": "kr-jp", "status": 200, "text_chars": 6601, "verdict": "no_figures"}
+{"id": "kr-seoul-animal-welfare-adoption-procedure", "part": "kr-jp", "status": 200, "text_chars": 5553, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "kr-animal-go-kr-rescue-animal-api", "part": "kr-jp", "status": 200, "verdict": "no_saved_page"}
+{"id": "kr-animal-go-kr-lost-animal-api", "part": "kr-jp", "status": 200, "text_chars": 4011, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "kr-animal-go-kr-shelter-directory", "part": "kr-jp", "status": 200, "text_chars": 3314, "verdict": "no_figures"}
+{"id": "kr-animal-go-kr-registration-notice", "part": "kr-jp", "status": 200, "text_chars": 7244, "verdict": "no_figures"}
+{"id": "kr-animal-go-kr-registration-guide", "part": "kr-jp", "status": 200, "text_chars": 4474, "figures": 5, "missing": [], "verdict": "figures_found"}
+{"id": "kr-animal-go-kr-adoption-guide", "part": "kr-jp", "status": 200, "text_chars": 2932, "verdict": "no_figures"}
+{"id": "kr-animal-go-kr-found-animal-guide", "part": "kr-jp", "status": 200, "text_chars": 2859, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "kr-animal-go-kr-promo-materials", "part": "kr-jp", "status": 200, "text_chars": 3145, "figures": 7, "missing": ["2027", "07"], "verdict": "figures_partial"}
+{"id": "kr-animal-go-kr-annual-welfare-survey-archive", "part": "kr-jp", "status": 200, "text_chars": 3009, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "jp-famic-pet-food-qa-alerts", "part": "kr-jp", "status": 200, "text_chars": 6242, "figures": 3, "missing": ["2023", "2026", "2024"], "verdict": "figures_missing"}
+{"id": "jp-moe-pet-disaster-guideline-owner-edition", "part": "kr-jp", "status": 200, "text_chars": 50553, "figures": 2, "missing": ["2013"], "verdict": "figures_partial"}
+{"id": "jp-moe-euthanasia-method-guideline", "part": "kr-jp", "status": 200, "text_chars": 1156, "figures": 3, "missing": ["1995", "2007"], "verdict": "figures_partial"}
+{"id": "jp-egov-rabies-prevention-act-rules", "part": "kr-jp", "status": 200, "text_chars": 10, "verdict": "thin_page"}
+{"id": "jp-egov-companion-animal-nurse-act", "part": "kr-jp", "status": 200, "text_chars": 10, "verdict": "thin_page"}
+{"id": "jp-egov-animal-welfare-act-rules", "part": "kr-jp", "status": 200, "text_chars": 10, "verdict": "thin_page"}
+{"id": "jp-jstage-doubutsu-no-junkanki", "part": "kr-jp", "status": 200, "text_chars": 2076, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "kr-kvma-vet-fee-posting-notice", "part": "kr-jp", "status": 200, "text_chars": 17028, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "jp-mhlw-zoonosis-handbook-2026", "part": "kr-jp", "status": 200, "text_chars": 51463, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "jp-moe-stop-56-days-sales-rule", "part": "kr-jp", "status": 200, "text_chars": 4690, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "jp-jvma-nichiju-homepage", "part": "kr-jp", "status": 0, "verdict": "no_saved_page"}
+{"id": "jp-pfftc-pet-food-fair-competition-code", "part": "kr-jp", "status": 0, "verdict": "no_saved_page"}
+{"id": "gb-defra-code-of-practice-welfare-dogs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 39786, "figures": 2, "missing": ["19"], "verdict": "figures_partial"}
+{"id": "gb-defra-buying-a-cat-or-dog", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9535, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-defra-ban-on-xl-bully-dogs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 12600, "verdict": "no_figures"}
+{"id": "gb-defra-dangerous-dogs-law-enforcers", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4190, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-gov-controlling-your-dog-in-public", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4813, "verdict": "no_figures"}
+{"id": "gb-gov-microchip-dog-cat", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6472, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "gb-gov-bring-pet-to-great-britain", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6839, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "gb-gov-taking-your-pet-abroad", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 7691, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "gb-defra-dog-breeding-licensing-guidance", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 68723, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "gb-defra-selling-animals-as-pets-licensing-guidance", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 169579, "verdict": "no_figures"}
+{"id": "gb-defra-stray-and-abandoned-dogs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 19217, "verdict": "no_figures"}
+{"id": "gb-defra-apha-echinococcus-multilocularis", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6651, "verdict": "no_figures"}
+{"id": "gb-ukhsa-brucella-canis-dog-owners", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 3939, "verdict": "no_figures"}
+{"id": "gb-cma-choosing-vet-practice-treatments", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4158, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "gb-defra-responsible-dog-ownership-report", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4026, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "gb-bva-brachycephalic-dogs-policy", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6308, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-bva-brachycephalic-dogs-position-pdf", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 21069, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-bva-extreme-conformation-policy", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6802, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-bva-bsava-neutering-policy-page", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 13414, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "gb-bva-bsava-neutering-policy-pdf", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 77905, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-bva-bsava-dangerous-dogs-act-position", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 90761, "verdict": "no_figures"}
+{"id": "gb-bva-obesity-policy-position", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 58893, "verdict": "no_figures"}
+{"id": "gb-bva-parasiticides-policy-position", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 69770, "verdict": "no_figures"}
+{"id": "gb-bva-parasite-treatments-owner-advice", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6391, "verdict": "no_figures"}
+{"id": "gb-bva-what-should-i-feed-my-dog", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 17490, "verdict": "no_figures"}
+{"id": "gb-bva-hot-weather-advice", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 8372, "verdict": "no_figures"}
+{"id": "gb-bva-brucella-canis-owner-advice", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 13277, "verdict": "no_figures"}
+{"id": "gb-bva-choosing-a-pet", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6623, "verdict": "no_figures"}
+{"id": "gb-bva-canine-health-schemes", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5804, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "gb-bva-chs-cmsm-scheme", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9665, "verdict": "no_figures"}
+{"id": "gb-bva-chs-getting-started-health-testing", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 8404, "verdict": "no_figures"}
+{"id": "gb-rkc-breeding-resources-health-schemes", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 19570, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "gb-rkc-health-standard-pdf", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 167391, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-rkc-breed-watch", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 29710, "verdict": "no_figures"}
+{"id": "gb-rkc-health-test-results-finder", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 12540, "verdict": "no_figures"}
+{"id": "gb-rkc-dog-care-basics", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 16665, "verdict": "no_figures"}
+{"id": "gb-rkc-dos-and-donts-of-owning-a-dog", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 17170, "verdict": "no_figures"}
+{"id": "gb-rspca-puppy-care-guide", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 29723, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-rspca-buying-a-puppy", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 38256, "verdict": "no_figures"}
+{"id": "gb-rspca-senior-dog-care", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 12018, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-rspca-dog-health", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 7381, "verdict": "no_figures"}
+{"id": "gb-rspca-dog-diet", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6282, "verdict": "no_figures"}
+{"id": "gb-rspca-dog-behaviour", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 11638, "verdict": "no_figures"}
+{"id": "gb-rspca-dog-environment", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9879, "verdict": "no_figures"}
+{"id": "gb-rspca-genetic-health-dogs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 20703, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-pdsa-paw-report-2026", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5730, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-pdsa-uk-pet-populations", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4017, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "gb-pdsa-pet-health-hub", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 2312, "verdict": "no_figures"}
+{"id": "gb-pdsa-antimicrobial-stewardship-report-2023", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 144763, "verdict": "no_figures"}
+{"id": "gb-dogstrust-dog-ownership-guide", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 17080, "verdict": "no_figures"}
+{"id": "gb-dogstrust-generation-pup-research", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 10167, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-dogstrust-research-year-in-review-2024", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 38032, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-dogstrust-new-puppy-vaccinations", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 7702, "verdict": "no_figures"}
+{"id": "gb-dogstrust-parvovirus", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 7521, "verdict": "no_figures"}
+{"id": "gb-dogstrust-neutering-advice", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 8310, "verdict": "no_figures"}
+{"id": "gb-dogstrust-microchipping-qa", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 7403, "verdict": "no_figures"}
+{"id": "gb-dogstrust-fleas", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 11165, "verdict": "no_figures"}
+{"id": "gb-dogstrust-ticks", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6988, "verdict": "no_figures"}
+{"id": "gb-dogstrust-considering-euthanasia", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6193, "verdict": "no_figures"}
+{"id": "gb-dogstrust-toxic-items-home-garden", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 8943, "verdict": "no_figures"}
+{"id": "gb-dogstrust-diet-and-nutrition", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9078, "verdict": "no_figures"}
+{"id": "gb-dogstrust-dental-hygiene", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 13261, "verdict": "no_figures"}
+{"id": "gb-dogstrust-brachycephalic-dogs-boas", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 7034, "verdict": "no_figures"}
+{"id": "gb-dogstrust-separation-anxiety", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 32056, "verdict": "no_figures"}
+{"id": "gb-dogstrust-hot-weather", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 11405, "verdict": "no_figures"}
+{"id": "gb-rvc-vetcompass-programme", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 2198, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-rvc-vetcompass-canine-disorders-tool", "part": "uk-ie-au-nz-za", "status": 200, "verdict": "no_saved_page"}
+{"id": "gb-rvc-vetcompass-infographics", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6716, "verdict": "no_figures"}
+{"id": "gb-cambridge-boas-research-group", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5653, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "gb-cambridge-boas-recognition-diagnosis", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 18513, "verdict": "no_figures"}
+{"id": "gb-rkc-respiratory-function-grading-scheme", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 35449, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "gb-rspca-dog-poisoning", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 8765, "verdict": "no_figures"}
+{"id": "gb-pdsa-poisons-and-hazards", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 13489, "verdict": "no_figures"}
+{"id": "gb-glasgow-canine-cmps-sf-pain-scale", "part": "uk-ie-au-nz-za", "status": 200, "verdict": "no_saved_page"}
+{"id": "gb-ukpetfood-obesity-reports", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 2457, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "gb-ukpetfood-data-statistics", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 2302, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-ukpetfood-dog-health-nutrition-advice", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6118, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-ukpetfood-codes-of-practice-fediaf", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 3777, "verdict": "no_figures"}
+{"id": "gb-legislation-animal-welfare-act-2006", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 14232, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "gb-legislation-dangerous-dogs-act-1991", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6597, "verdict": "no_figures"}
+{"id": "gb-legislation-microchipping-cats-dogs-england-2023", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 7271, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "gb-legislation-licensing-activities-involving-animals-england-2018", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 14051, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "gb-wales-code-of-practice-welfare-dogs-pdf", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 73868, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "gb-wales-how-to-look-after-your-dog", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 11614, "verdict": "no_figures"}
+{"id": "gb-scotland-code-of-practice-welfare-dogs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 2441, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "gb-abtc-ethical-dog-training-leaflet", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 13188, "verdict": "no_figures"}
+{"id": "gb-abtc-standard-animal-trainer-2024", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9438, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-pdsa-certified-dog-behaviourists", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6692, "verdict": "no_figures"}
+{"id": "gb-savsnet-about", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 7028, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-battersea-cost-of-owning-a-dog", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 10134, "figures": 8, "missing": [], "verdict": "figures_found"}
+{"id": "gb-daera-ni-code-of-practice-welfare-dogs", "part": "uk-ie-au-nz-za", "status": 403, "verdict": "no_saved_page"}
+{"id": "gb-vmd-product-information-database", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5141, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-rcvs-pet-owners", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 12783, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-rcvs-supporting-guidance-vets", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 10261, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-vmd-responsible-use-antimicrobials", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 10567, "verdict": "no_figures"}
+{"id": "gb-apha-gb-pet-health-certificate", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6210, "verdict": "no_figures"}
+{"id": "gb-defra-rabies-spot-and-report", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 8147, "verdict": "no_figures"}
+{"id": "gb-defra-pet-animals-preparing-for-changes", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 20644, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "gb-bluecross-dog-health-advice", "part": "uk-ie-au-nz-za", "status": 403, "verdict": "no_saved_page"}
+{"id": "gb-abi-pet-insurance-claims", "part": "uk-ie-au-nz-za", "status": 403, "verdict": "no_saved_page"}
+{"id": "gb-bsava-client-information-leaflets", "part": "uk-ie-au-nz-za", "status": 403, "verdict": "no_saved_page"}
+{"id": "ie-dafm-how-to-be-a-responsible-dog-owner", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5811, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ie-dafm-my-legal-responsibilities-as-a-dog-owner", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4809, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "ie-dafm-dog-control-policy", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 10472, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ie-dafm-ban-on-xl-bully-dogs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9685, "verdict": "no_figures"}
+{"id": "ie-dafm-animal-welfare-publications", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 12405, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "ie-oireachtas-dog-breeding-establishments-act-2010", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4107, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "ie-si-63-2015-microchipping-of-dogs-regulations", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 28162, "verdict": "no_figures"}
+{"id": "ie-si-683-2019-dog-licensing-database-regulations", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6211, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "ie-oireachtas-animal-health-and-welfare-act-2013", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9401, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "ie-vci-doing-the-best-for-your-pet-leaflet", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 15351, "verdict": "no_figures"}
+{"id": "ie-dogstrust-ireland-getting-a-dog-responsibly", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9263, "verdict": "no_figures"}
+{"id": "ie-dogstrust-ireland-puppy-advice", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4221, "verdict": "no_figures"}
+{"id": "au-rspca-kb-dog-vaccinations", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 11823, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "au-rspca-kb-should-i-have-my-pet-desexed", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5667, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "au-rspca-kb-heatstroke", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6085, "verdict": "no_figures"}
+{"id": "au-rspca-kb-tick-paralysis", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 8831, "verdict": "no_figures"}
+{"id": "au-rspca-kb-what-should-i-feed-my-dog", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 12430, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "au-rspca-kb-is-my-dog-overweight", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 2715, "verdict": "no_figures"}
+{"id": "au-rspca-kb-docked-tails", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 3533, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "au-rspca-kb-socialise-my-puppy", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 11600, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "au-rspca-kb-exercise-my-puppy", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 7660, "verdict": "no_figures"}
+{"id": "au-rspca-kb-feed-my-puppy", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 13711, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "au-rspca-kb-bring-home-new-puppy", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6542, "verdict": "no_figures"}
+{"id": "au-rspca-kb-arthritis", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4753, "verdict": "no_figures"}
+{"id": "au-rspca-kb-exaggerated-physical-features", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5453, "verdict": "no_figures"}
+{"id": "au-rspca-kb-separation-anxiety", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 8543, "verdict": "no_figures"}
+{"id": "au-rspca-kb-aggression", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4663, "verdict": "no_figures"}
+{"id": "au-rspca-kb-reward-based-training", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4215, "verdict": "no_figures"}
+{"id": "au-rspca-kb-leptospirosis", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 8952, "verdict": "no_figures"}
+{"id": "au-ama-pets-in-australia-2025", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 281411, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "au-ama-pets-in-australia-2022", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 229289, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "au-daff-bicon-import-conditions", "part": "uk-ie-au-nz-za", "status": 403, "verdict": "no_saved_page"}
+{"id": "au-apvma-pubcris", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 10091, "verdict": "no_figures"}
+{"id": "au-vetcompass-australia", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5634, "verdict": "no_figures"}
+{"id": "au-nsw-olg-changes-to-dog-breeding-laws", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9572, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "au-dogs-australia-health-wellbeing", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 3350, "verdict": "no_figures"}
+{"id": "au-dogs-australia-ticks-and-fleas", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9719, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "au-vic-code-of-practice-breeding-rearing-businesses", "part": "uk-ie-au-nz-za", "status": 403, "verdict": "no_saved_page"}
+{"id": "au-nsw-code-of-practice-breeding-dogs-cats", "part": "uk-ie-au-nz-za", "status": 403, "verdict": "no_saved_page"}
+{"id": "au-vic-common-dog-poisons", "part": "uk-ie-au-nz-za", "status": 403, "verdict": "no_saved_page"}
+{"id": "au-daff-import-permits-cats-dogs", "part": "uk-ie-au-nz-za", "status": 0, "verdict": "no_saved_page"}
+{"id": "au-daff-cats-dogs-faq", "part": "uk-ie-au-nz-za", "status": 0, "verdict": "no_saved_page"}
+{"id": "au-daff-assistance-dogs-import", "part": "uk-ie-au-nz-za", "status": 0, "verdict": "no_saved_page"}
+{"id": "au-qld-dog-ownership-laws", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5389, "figures": 4, "missing": [], "verdict": "figures_found"}
+{"id": "au-qld-choosing-a-pet-and-caring-for-it", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6482, "verdict": "no_figures"}
+{"id": "au-qld-microchipping-laws-sale-cats-dogs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 3338, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "au-qld-animal-management-cats-and-dogs-act-2008", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 1053, "verdict": "no_figures"}
+{"id": "au-wa-stop-puppy-farming", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 20104, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "au-sa-breeder-licensing-scheme", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5031, "figures": 6, "missing": [], "verdict": "figures_found"}
+{"id": "au-tas-animal-welfare-dogs-regulations-2026", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 88752, "verdict": "no_figures"}
+{"id": "au-rspca-kb-is-desexing-mandatory", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5392, "figures": 7, "missing": [], "verdict": "figures_found"}
+{"id": "au-usyd-vet-hospital-ticks-dogs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5919, "verdict": "no_figures"}
+{"id": "au-dogs-victoria-tick-paralysis-fact-sheet", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 10392, "verdict": "no_figures"}
+{"id": "au-rspca-kb-companion-animal-legislation", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 3431, "verdict": "no_figures"}
+{"id": "nz-mpi-code-of-welfare-dogs-pdf", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 0, "verdict": "thin_page"}
+{"id": "nz-mpi-code-of-welfare-dogs-page", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 0, "verdict": "thin_page"}
+{"id": "nz-mpi-guide-care-and-procedures-regulations", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 0, "verdict": "thin_page"}
+{"id": "nz-mpi-import-guidance-cats-and-dogs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 0, "verdict": "thin_page"}
+{"id": "nz-nzva-position-responsible-dog-ownership", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 4670, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "nz-nzva-policy-vaccine-use-cats-dogs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 3338, "verdict": "no_figures"}
+{"id": "nz-nzva-position-sterilisation-dogs-cats", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6082, "verdict": "no_figures"}
+{"id": "nz-nzva-position-statements-index", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6320, "verdict": "no_figures"}
+{"id": "nz-canz-pet-data-report-2024", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 86408, "figures": 10, "missing": [], "verdict": "figures_found"}
+{"id": "nz-spca-dog-tethering-regulations-faqs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 12339, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "nz-spca-exercise-and-enrichment-for-dogs", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9455, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "nz-spca-desexing-companion-animals", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 12407, "verdict": "no_figures"}
+{"id": "nz-spca-bringing-new-dog-or-puppy-home", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 16713, "verdict": "no_figures"}
+{"id": "nz-legislation-care-and-procedures-regulations-2018", "part": "uk-ie-au-nz-za", "status": 202, "verdict": "no_saved_page"}
+{"id": "nz-legislation-dog-control-act-1996", "part": "uk-ie-au-nz-za", "status": 202, "verdict": "no_saved_page"}
+{"id": "za-sava-dog-cat-vaccination-guidelines-2019-docx", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 12779, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "za-sava-vaccination-guidelines-page", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 3310, "verdict": "no_figures"}
+{"id": "za-sava-buying-a-puppy", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 6112, "verdict": "no_figures"}
+{"id": "za-sava-sterilising", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5781, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "za-sava-hip-and-elbow-dysplasia-scheme", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 7371, "figures": 1, "missing": [], "verdict": "figures_found"}
+{"id": "za-sava-deworming", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 5449, "verdict": "no_figures"}
+{"id": "za-savc-code-of-conduct-veterinarians", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 210600, "verdict": "no_figures"}
+{"id": "za-nicd-rabies", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 9029, "figures": 3, "missing": [], "verdict": "figures_found"}
+{"id": "za-kusa-canine-health", "part": "uk-ie-au-nz-za", "status": 200, "text_chars": 3530, "figures": 2, "missing": [], "verdict": "figures_found"}
+{"id": "za-up-onderstepoort-faculty-veterinary-science", "part": "uk-ie-au-nz-za", "status": 403, "verdict": "no_saved_page"}

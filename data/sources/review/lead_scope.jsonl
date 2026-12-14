@@ -1,0 +1,15 @@
+{"id": "cn-cdc-rabies-technical-guideline-2016", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, human rabies guideline for dog-bite exposure, kept as zoonosis background"}
+{"id": "cn-tsinghua-dogs", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, dog-specific image dataset"}
+{"id": "de-barc-3d-dog-shape", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, dog-specific dataset and model"}
+{"id": "gb-oxford-iiit-pet-dataset", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, dog and cat breed image dataset"}
+{"id": "int-zenodo-petfinder-dogs-images", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, dog-specific image dataset"}
+{"id": "de-btk-leitlinien-uebersicht", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, index that lists the German dog and cat guidelines"}
+{"id": "gb-pdsa-pet-health-hub", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, entry page to vet-written dog health articles"}
+{"id": "gb-abtc-standard-animal-trainer-2024", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, occupational standard that applies to dog trainers (professional_standards)"}
+{"id": "gb-rcvs-supporting-guidance-vets", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, professional conduct guidance for vets (professional_standards)"}
+{"id": "int-paho-flujograma-rabia-pre-postexposicion", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, flowchart for dog-transmitted human rabies, kept as zoonosis background"}
+{"id": "int-pet-nutrition-alliance", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, dog calorie calculator and manufacturer report"}
+{"id": "us-fda-green-book", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, approved animal drug list, covers dog drugs"}
+{"id": "us-osu-indoor-pet-initiative", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, program site with dog pages (puppy preparation, crate training)"}
+{"id": "be-vlaanderen-teckel-populairste-hondenras-2025", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, the page is the primary release of the 2025 DogID registration figures and the figures match the row"}
+{"id": "int-wikivet-veterinary-education-resource", "verdict": "ok", "fix": {}, "note": "Lead review 2026-12-14: kept in scope, free veterinary encyclopedia whose entry page is the resource (5,935 articles, Dogs section)"}

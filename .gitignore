@@ -1,0 +1,5 @@
+data/raw/
+__pycache__/
+*.pyc
+data/sources/review/todo_*.json
+.DS_Store
